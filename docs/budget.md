@@ -14,3 +14,4 @@ Start (2026-11-22, before skip-leg-day): account used 58,033 / 124,177 (66,144 l
 | الفهمان #13 v2 (hook line only) | 0 (study set reused) | - | 78 (eleven_v4, 1 line) | 78 | 18,928 / 50,000 | 35,023 (account, 2026-11-24 before this line) -> ~34,945 |
 | الفهمان #14 oldest-skipper | 0 (all boards code-drawn) | - | 934 (eleven_v4, 1 take) | 934 | 19,862 / 50,000 | 34,945 (account, 2026-11-25 before this video) -> 34,011 |
 | الفهمان #15 uk-drives-left (Omar approved going below the 16K floor) | 1,294 (3 props, 2K) | - | 967 (eleven_v4, 1 take) | 2,261 listed / 2,693 account delta | 22,555 / 50,000 (by account delta) | 3,253 -> 560 |
+| الفهمان #18 water-week (running total adds #16 3,105 + #17 1,423 from images/elfahman/credits.md, not listed here before) | 0 (all boards code-drawn) | - | 1,334 (eleven_v4: hook test 62 + hook transcript 26 + 1 take 1,246) | 1,334 | 28,417 / 50,000 | 118,853 -> 117,519 (Creator plan, 131,000/month) |

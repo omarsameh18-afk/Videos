@@ -338,3 +338,22 @@ comma 0.15, "…" 0.25, mystery 0.7, tail 0.4) the voice would still be ~66.8 s;
 nothing was sped up or cut. The prop picture (~190) and the independent full-take transcript (~375) were NOT generated.
 Omar's decision (2026-11-28): cut script line 7 out of the EXISTING take (no new recording). Edited voice 64.52 s. حمادة drawn in code (no picture
 generated). Account at the end: **10,460 / 131,000 used (unchanged)**. **Episode 17 total: 1,423.**
+
+## Episode 18 — لو المية قطعت عن الدنيا أسبوع (2026-11-29)
+
+Account before (2026-11-29, `account_get_usage`, before any generation): **12,147 / 131,000 used -> 118,853 left** (Creator plan, shared with
+another channel). Planned: hook test (~64) + hook check transcript (~26) + ONE full take (estimate **1,246**, `estimate_only`) = **~1,336**;
+stop line 1,400. No pictures (حمادة is the #17 code drawing). Flow "Elfahman 18 water week" (`bXR1mQ6KcCyVCWBQTcG2`).
+
+| Item | Model / settings | Generation ID | Credits |
+|---|---|---|---|
+| Hook test 1: line 1 only, sent exactly `لَوْ المَيَّة قِطْعِتْ عَنِ الدُّنْيا كُلَّها… أُسْبوع كامِلْ؟` (4.64 s) | eleven_v4, Fodoly | LK8jiImTBVdqVTczP8dP | 62 |
+| Hook check: independent Scribe transcript (plain audio) -> "لو المية قطعت عن الدنيا كلها أسبوع كامل" (all 8 words right; vowel after م measured open /a/ = mayya). No 2nd hook test | eleven_scribe_v1 | b4xcnlEaNHPMSlMLVSiS | 26 |
+| Voice: ONE full take of the VOICE TEXT, sent exactly as written (`series/elfahman/videos/18-water-week/voice.sent.txt`, tashkeel untouched, tags inline as #17, no extra instruction tag). **64.80 s raw** | eleven_v4, Fodoly | Q3ItwkoaFPcDE7twwviJ | 1,246 |
+| Word timing: Scribe forced to the sent text (wired to the voice node) | eleven_scribe_v1 | qGVVd8qfeTKgL2JAQEHo | 0 |
+| Pause edit at 1.0x (`tools/pace.py`, boundaries snapped with `scripts/elfahman/snap16.py`): 64.80 s -> 63.69 s | no new generation | – | 0 |
+| Pictures: none (حمادة + the 3 neighbours = the #17 code drawings; خالتي سعاد, the friend, all objects drawn in code). SFX + bed synthesized (`tools/water_sfx.py`, `tools/curious_bed.py`) | – | – | 0 |
+| **Episode 18 total** | | | **1,334** |
+
+Account after (2026-11-29, `account_get_usage`): **13,481 / 131,000 used -> 117,519 left** (moved by exactly 1,334). The independent full-take transcript
+(~360 credits) was NOT made: it would have put the video at ~1,700, over the 1,400 stop line.

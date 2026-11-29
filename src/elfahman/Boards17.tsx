@@ -26,22 +26,22 @@ export const at = (w: string, nth = 0) => {
 };
 
 // ------------------------------------------------------------------ text + small parts
-const T: React.FC<{x: number; y: number; size: number; color?: string; stroke?: number; children: React.ReactNode; anchor?: 'middle' | 'start' | 'end'; ltr?: boolean; s?: number; rot?: number; o?: number; sw?: string}> =
+export const T: React.FC<{x: number; y: number; size: number; color?: string; stroke?: number; children: React.ReactNode; anchor?: 'middle' | 'start' | 'end'; ltr?: boolean; s?: number; rot?: number; o?: number; sw?: string}> =
 ({x, y, size, color = '#fff', stroke = 0, children, anchor = 'middle', ltr = false, s = 1, rot = 0, o = 1, sw = INK}) => (s <= 0 ? null : (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`} opacity={o}>
     <text x={0} y={0} textAnchor={anchor} direction={ltr ? 'ltr' : 'rtl'} fontFamily="Cairo" fontWeight={900} fontSize={size} fill={color}
       stroke={stroke ? sw : 'none'} strokeWidth={stroke} strokeLinejoin="round" paintOrder="stroke" dominantBaseline="middle">{children}</text>
   </g>
 ));
-const DayPill: React.FC<{text: string; s?: number; dark?: boolean}> = ({text, s = 1, dark = false}) => (s <= 0 ? null : (
+export const DayPill: React.FC<{text: string; s?: number; dark?: boolean}> = ({text, s = 1, dark = false}) => (s <= 0 ? null : (
   <g transform={`translate(540 84) scale(${s})`}>
     <rect x={-210} y={-56} width={420} height={112} rx={56} fill="#000" opacity={0.3} transform="translate(6 8)" />
     <rect x={-210} y={-56} width={420} height={112} rx={56} fill={dark ? '#FFE9A8' : YEL} stroke={INK} strokeWidth={8} />
     <T x={0} y={4} size={60} color={INK}>{text}</T>
   </g>
 ));
-const stampK = (dt: number) => (dt <= 0 ? 0 : dt < 0.12 ? 1.8 - 0.8 * easeIn(dt / 0.12) : 1 + wobble(dt - 0.12, 3, 10) * 0.06);
-const Cross: React.FC<{x: number; y: number; dt: number; r?: number}> = ({x, y, dt, r = 60}) => {
+export const stampK = (dt: number) => (dt <= 0 ? 0 : dt < 0.12 ? 1.8 - 0.8 * easeIn(dt / 0.12) : 1 + wobble(dt - 0.12, 3, 10) * 0.06);
+export const Cross: React.FC<{x: number; y: number; dt: number; r?: number}> = ({x, y, dt, r = 60}) => {
   const k = stampK(dt);
   if (k <= 0) return null;
   return (
@@ -51,7 +51,7 @@ const Cross: React.FC<{x: number; y: number; dt: number; r?: number}> = ({x, y, 
     </g>
   );
 };
-const Check: React.FC<{x: number; y: number; dt: number; r?: number}> = ({x, y, dt, r = 56}) => {
+export const Check: React.FC<{x: number; y: number; dt: number; r?: number}> = ({x, y, dt, r = 56}) => {
   const k = stampK(dt);
   if (k <= 0) return null;
   return (
@@ -72,10 +72,10 @@ const Plug: React.FC<{x: number; y: number; s: number; rot?: number}> = ({x, y, 
     <rect x={44} y={-24} width={30} height={9} rx={4} fill="#C9C9C9" stroke={INK} strokeWidth={4} />
   </g>
 );
-const QMark: React.FC<{x: number; y: number; s: number; size?: number; color?: string}> = ({x, y, s, size = 300, color = YEL}) => (s <= 0 ? null : (
+export const QMark: React.FC<{x: number; y: number; s: number; size?: number; color?: string}> = ({x, y, s, size = 300, color = YEL}) => (s <= 0 ? null : (
   <text x={x} y={y + size * 0.35 * s} textAnchor="middle" fontFamily="Cairo" fontWeight={900} fontSize={size * s} fill={color} stroke={INK} strokeWidth={size * s * 0.06} paintOrder="stroke">؟</text>
 ));
-const Glow: React.FC<{x: number; y: number; r: number; c?: string; o?: number; id: string}> = ({x, y, r, c = '#FFD27A', o = 1, id}) => (o <= 0 ? null : (
+export const Glow: React.FC<{x: number; y: number; r: number; c?: string; o?: number; id: string}> = ({x, y, r, c = '#FFD27A', o = 1, id}) => (o <= 0 ? null : (
   <g opacity={o}>
     <defs><radialGradient id={id}><stop offset="0%" stopColor={c} stopOpacity={0.75} /><stop offset="45%" stopColor={c} stopOpacity={0.28} /><stop offset="100%" stopColor={c} stopOpacity={0} /></radialGradient></defs>
     <circle cx={x} cy={y} r={r} fill={`url(#${id})`} />
@@ -96,7 +96,7 @@ const Candle: React.FC<{x: number; y: number; s: number; t: number}> = ({x, y, s
   );
 };
 // a few drops / a puddle
-const Drop: React.FC<{x: number; y: number; s?: number; c?: string}> = ({x, y, s = 1, c = '#7CC4F4'}) => (
+export const Drop: React.FC<{x: number; y: number; s?: number; c?: string}> = ({x, y, s = 1, c = '#7CC4F4'}) => (
   <path transform={`translate(${x} ${y}) scale(${s})`} d="M 0 -22 Q 14 -2 12 8 Q 8 18 0 18 Q -8 18 -12 8 Q -14 -2 0 -22 Z" fill={c} stroke={INK} strokeWidth={4} />
 );
 
@@ -225,8 +225,8 @@ export const hand = (x: number, y: number, h: number, a: {tx: number; ty: number
 };
 
 // ------------------------------------------------------------------ neighbours / other people (code-drawn, friendly)
-type PV = 'old' | 'track' | 'cap' | 'operator';
-const Person: React.FC<{x: number; y: number; h: number; t: number; v: PV; laugh?: number; sit?: boolean; arm?: 'down' | 'hold' | 'up' | 'phone'; flip?: boolean; face?: 'smile' | 'shock' | 'laugh'; o?: number}> =
+export type PV = 'old' | 'track' | 'cap' | 'operator';
+export const Person: React.FC<{x: number; y: number; h: number; t: number; v: PV; laugh?: number; sit?: boolean; arm?: 'down' | 'hold' | 'up' | 'phone'; flip?: boolean; face?: 'smile' | 'shock' | 'laugh'; o?: number}> =
 ({x, y, h, t, v, laugh = 0, sit = false, arm = 'down', flip = false, face = 'smile', o = 1}) => {
   const k = h / 700;
   const skin = v === 'old' ? '#B9835A' : v === 'cap' ? '#A97650' : v === 'operator' ? '#F0C9A6' : '#C48A5C';
@@ -299,7 +299,7 @@ const Battery: React.FC<{x: number; y: number; s: number; lvl: number}> = ({x, y
     </g>
   );
 };
-const PhoneG: React.FC<{x: number; y: number; s: number; rot?: number; t: number; pct: number; dim?: number; children?: React.ReactNode}> = ({x, y, s, rot = 0, t, pct, dim = 0, children}) => (
+export const PhoneG: React.FC<{x: number; y: number; s: number; rot?: number; t: number; pct: number; dim?: number; children?: React.ReactNode}> = ({x, y, s, rot = 0, t, pct, dim = 0, children}) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     <rect x={-110} y={-200} width={220} height={400} rx={34} fill="#000" opacity={0.25} transform="translate(10 12)" />
     <rect x={-110} y={-200} width={220} height={400} rx={34} fill="#262626" stroke={INK} strokeWidth={8} />
@@ -324,7 +324,7 @@ const Bulb: React.FC<{x: number; y: number; s: number; on: number; id: string}> 
     <path d="M -18 98 L 18 98 L 8 112 L -8 112 Z" fill={INK} />
   </g>
 );
-const Globe: React.FC<{x: number; y: number; r: number; dark: number; id: string}> = ({x, y, r, dark, id}) => (
+export const Globe: React.FC<{x: number; y: number; r: number; dark: number; id: string}> = ({x, y, r, dark, id}) => (
   <g transform={`translate(${x} ${y})`}>
     <Glow x={0} y={0} r={r * 2} o={1 - dark} id={id} c="#9AD8FF" />
     <circle r={r} fill={dark > 0.5 ? '#3A4250' : '#3F8FE0'} stroke={INK} strokeWidth={r * 0.12} />
@@ -335,7 +335,7 @@ const Globe: React.FC<{x: number; y: number; r: number; dark: number; id: string
     {dark > 0 && dark < 1 && <circle r={r} fill="#000" opacity={dark * 0.3} />}
   </g>
 );
-const Clock: React.FC<{x: number; y: number; r: number; t: number; speed?: number}> = ({x, y, r, t, speed = 1}) => {
+export const Clock: React.FC<{x: number; y: number; r: number; t: number; speed?: number}> = ({x, y, r, t, speed = 1}) => {
   const ma = t * 360 * speed, ha = ma / 12 + 60;
   return (
     <g transform={`translate(${x} ${y})`}>
@@ -790,7 +790,7 @@ export const B10: React.FC<BoardProps> = ({t, b0}) => {
     </Scene>
   );
 };
-const Moon: React.FC<{x: number; y: number; r: number}> = ({x, y, r}) => (
+export const Moon: React.FC<{x: number; y: number; r: number}> = ({x, y, r}) => (
   <g transform={`translate(${x} ${y})`}>
     <circle r={r * 1.8} fill="#FFF7D0" opacity={0.08} />
     <circle r={r} fill="#FFF3C4" stroke={INK} strokeWidth={6} />
