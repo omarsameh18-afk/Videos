@@ -357,3 +357,27 @@ stop line 1,400. No pictures (حمادة is the #17 code drawing). Flow "Elfahma
 
 Account after (2026-11-29, `account_get_usage`): **13,481 / 131,000 used -> 117,519 left** (moved by exactly 1,334). The independent full-take transcript
 (~360 credits) was NOT made: it would have put the video at ~1,700, over the 1,400 stop line.
+
+## Episode 19 — لو النت وقع عن الدنيا أسبوع (2026-12-01)
+
+Reused files located BEFORE any generation:
+1. Character library + study set: `public/elfahman/lib/*.png` + `character.json` (code `src/elfahman/lib/Character.tsx`), set `public/elfahman/lib/set_bg.jpg` / `set_fg.png` (`src/elfahman/lib/Set.tsx`).
+2. Video #18 render script/config: `src/elfahman/videos/Water.tsx` (+ `src/elfahman/Boards18.tsx`, `scripts/elfahman/build_timing18.py`, `scripts/elfahman/layoutcheck18.mjs`).
+3. حمادة: in #17/#18 he is NOT a picture file but ONE code drawing, `Hamada` in `src/elfahman/Boards17.tsx:174` (expressions = `Face` states sleepy/neutral/confused/annoyed/amazed/happy/worried/laugh). #18 imported the same component. Reused as is.
+4. #17's 3 neighbours: `Person` in `src/elfahman/Boards17.tsx:229` (`v` = 'old' galabeya + glasses, 'track' young guy in a tracksuit, 'cap' middle-aged man with a cap). خالتي سعاد = `Suad` in `src/elfahman/Boards18.tsx:518`.
+5. Caption font: Cairo Black (`src/elfahman/lib/cairoFont.ts`, `src/elfahman/lib/Captions.tsx`). #18 final voice settings: eleven_v4, voice XFkxnO6GgzVSxqEN2NVq, generations_count 1, audio tags inline, no extra instruction tag, connector defaults (this connector has no speed setting, so 0.95 cannot be set).
+
+Account before (2026-12-01, `account_get_usage`, before any generation): **17,944 / 131,000 used -> 113,056 left** (Creator, shared with another channel).
+Plan: hook test (~62) + hook transcript (~26) + ONE full take (`estimate_only`: **1,313**) = **~1,401**; stop line 1,450. Flow "Elfahman 19 internet week" (`TOAkyC2DcACyr4EVLyBK`).
+
+| Item | Model / settings | Generation ID | Credits |
+|---|---|---|---|
+| Hook test 1: line 1 only, sent exactly `لَوْ النِّتّ وِقِع عَنِ الدُّنْيا كُلَّها… أُسْبوع كامِلْ؟` (4.28 s) | eleven_v4, Fodoly | reotA3AQr4jPU7Z0JnKt | 58 |
+| Hook check: independent Scribe transcript (plain audio file) -> "لو النت وقع عن الدنيا كلها أسبوع كامل" (all 7 words right). No 2nd hook test | eleven_scribe_v1 | uloK4e6zqT411xwWvPAZ | 23 |
+| Voice: ONE full take of the VOICE TEXT, sent exactly as written (`series/elfahman/videos/19-internet-week/voice.sent.txt`, tashkeel untouched, tags inline as #18, no extra instruction tag). **65.92 s raw** | eleven_v4, Fodoly | 5lXXslzLH6FYUGvN3UZ0 | 1,313 |
+| Word timing / pronunciation check: FREE forced alignment (Scribe wired to the voice node, forced to the sent text) | eleven_scribe_v1 | J8d3JKRXn0Vjna65er8H | 0 |
+| Pause edit at 1.0x (`tools/pace.py`, boundaries snapped with `scripts/elfahman/snap16.py`): 65.92 s -> 63.67 s (+0.04 s rounding = 63.71 s timeline) | no new generation | – | 0 |
+| Pictures: none (حمادة + neighbours = the #17 code drawings, the mother = #18's خالتي سعاد with a beige scarf; brother, waiter, all objects drawn in code). SFX + bed synthesized (`tools/internet_sfx.py`, `tools/curious_bed.py`) | – | – | 0 |
+| **Episode 19 total** | | | **1,394** |
+
+Account after (2026-12-01, `account_get_usage`): **19,338 / 131,000 used -> 111,662 left** (moved by exactly 1,394). No paid independent transcript of the full take.

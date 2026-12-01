@@ -515,7 +515,7 @@ export const B9: React.FC<BoardProps> = ({t, b0}) => {
 };
 
 // ------------------------------------------------------------------ خالتي سعاد (code-drawn: kind lady ~60, black galabeya, light headscarf, glasses, proud smile)
-const Suad: React.FC<{x: number; y: number; h: number; t: number; reach: number}> = ({x, y, h, t, reach}) => {
+export const Suad: React.FC<{x: number; y: number; h: number; t: number; reach: number; scarf?: string}> = ({x, y, h, t, reach, scarf = '#EDE3D0'}) => {
   const k = h / 700;
   const lean = reach * 10;
   const arm = (sx: number, tx: number, ty: number) => {
@@ -531,9 +531,9 @@ const Suad: React.FC<{x: number; y: number; h: number; t: number; reach: number}
       {arm(88, lerp(70, 40, reach), lerp(430, 470, reach))}
       {arm(212, lerp(230, 290, reach), lerp(430, 520, reach))}
       {/* head + light headscarf */}
-      <path d="M 70 112 Q 70 20 150 20 Q 230 20 230 112 L 236 200 Q 150 222 64 200 Z" fill="#EDE3D0" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      <path d="M 70 112 Q 70 20 150 20 Q 230 20 230 112 L 236 200 Q 150 222 64 200 Z" fill={scarf} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
       <ellipse cx={150} cy={112} rx={58} ry={66} fill="#C08A60" stroke={INK} strokeWidth={5} />
-      <path d="M 92 92 Q 150 40 208 92 Q 200 50 150 44 Q 100 50 92 92 Z" fill="#EDE3D0" stroke={INK} strokeWidth={5} />
+      <path d="M 92 92 Q 150 40 208 92 Q 200 50 150 44 Q 100 50 92 92 Z" fill={scarf} stroke={INK} strokeWidth={5} />
       {/* glasses + kind eyes + proud smile */}
       <g fill="none" stroke="#3a2a22" strokeWidth={5}><circle cx={126} cy={112} r={17} /><circle cx={174} cy={112} r={17} /><path d="M 143 110 Q 150 106 157 110" /></g>
       {[126, 174].map((ex) => <path key={ex} d={`M ${ex - 9} ${114} Q ${ex} ${106} ${ex + 9} ${114}`} stroke={INK} strokeWidth={4.5} fill="none" strokeLinecap="round" />)}

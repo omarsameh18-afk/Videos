@@ -226,14 +226,15 @@ export const hand = (x: number, y: number, h: number, a: {tx: number; ty: number
 
 // ------------------------------------------------------------------ neighbours / other people (code-drawn, friendly)
 export type PV = 'old' | 'track' | 'cap' | 'operator';
-export const Person: React.FC<{x: number; y: number; h: number; t: number; v: PV; laugh?: number; sit?: boolean; arm?: 'down' | 'hold' | 'up' | 'phone'; flip?: boolean; face?: 'smile' | 'shock' | 'laugh'; o?: number}> =
-({x, y, h, t, v, laugh = 0, sit = false, arm = 'down', flip = false, face = 'smile', o = 1}) => {
+export const Person: React.FC<{x: number; y: number; h: number; t: number; v: PV; laugh?: number; sit?: boolean; arm?: 'down' | 'hold' | 'up' | 'phone'; flip?: boolean; face?: 'smile' | 'shock' | 'laugh'; o?: number; tc?: string; pc?: string; armXY?: [number, number][]}> =
+({x, y, h, t, v, laugh = 0, sit = false, arm = 'down', flip = false, face = 'smile', o = 1, tc, pc, armXY}) => {
+  // tc / pc (episode 19): optional clothes recolour so the same neighbour drawing can appear twice without looking like a clone
   const k = h / 700;
   const skin = v === 'old' ? '#B9835A' : v === 'cap' ? '#A97650' : v === 'operator' ? '#F0C9A6' : '#C48A5C';
-  const top = v === 'old' ? '#E9E4D6' : v === 'track' ? '#C73A3A' : v === 'cap' ? '#6F8D9E' : '#F4F1E8';
-  const pants = v === 'track' ? '#C73A3A' : v === 'cap' ? '#4A4E58' : v === 'operator' ? '#3E3A45' : '#E9E4D6';
+  const top = tc ?? (v === 'old' ? '#E9E4D6' : v === 'track' ? '#C73A3A' : v === 'cap' ? '#6F8D9E' : '#F4F1E8');
+  const pants = pc ?? (tc && v === 'old' ? tc : v === 'track' ? '#C73A3A' : v === 'cap' ? '#4A4E58' : v === 'operator' ? '#3E3A45' : '#E9E4D6');
   const bob = laugh ? Math.abs(Math.sin(t * 10)) * -6 * laugh : 0;
-  const arms: [number, number][] = arm === 'hold' ? [[118, 372], [182, 372]] : arm === 'up' ? [[40, 90], [260, 90]] : arm === 'phone' ? [[78, 430], [190, 330]] : [[70, 430], [230, 430]];
+  const arms: [number, number][] = armXY ?? (arm === 'hold' ? [[118, 372], [182, 372]] : arm === 'up' ? [[40, 90], [260, 90]] : arm === 'phone' ? [[78, 430], [190, 330]] : [[70, 430], [230, 430]]);
   return (
     <g transform={`translate(${x} ${y + bob}) scale(${(flip ? -1 : 1) * k} ${k}) translate(-150 0)`} opacity={o}>
       {/* legs */}
