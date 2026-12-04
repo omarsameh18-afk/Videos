@@ -381,3 +381,29 @@ Plan: hook test (~62) + hook transcript (~26) + ONE full take (`estimate_only`: 
 | **Episode 19 total** | | | **1,394** |
 
 Account after (2026-12-01, `account_get_usage`): **19,338 / 131,000 used -> 111,662 left** (moved by exactly 1,394). No paid independent transcript of the full take.
+
+## Episode 20 — إيه اللي هيحصل لو حفرت لحد الناحية التانية من الأرض؟ (2026-12-04)
+
+Reused files located BEFORE any generation (branch started from the #19 branch `claude/elfahman-internet-outage-bh2uhn`, fast-forward):
+1. Character library + study/desk set: `public/elfahman/lib/*.png` + `character.json` (`src/elfahman/lib/Character.tsx`), set `public/elfahman/lib/set_bg.jpg` / `set_fg.png` (`src/elfahman/lib/Set.tsx`).
+2. Video #19 render script/config: `src/elfahman/videos/Internet.tsx` (+ `src/elfahman/Boards19.tsx`, `scripts/elfahman/build_timing19.py`, `scripts/elfahman/layoutcheck19.mjs`, `scripts/render.sh`, `remotion.config.ts`).
+3. حمادة: the ONE code drawing `Hamada` in `src/elfahman/Boards17.tsx:174` (expressions = `Face` states), used unchanged in #17/#18/#19.
+4. #17's 3 neighbours: `Person` (`v` old / track / cap, recolour `tc`/`pc`) in `src/elfahman/Boards17.tsx:229`. #19's mother = `Suad` (`src/elfahman/Boards18.tsx:518`) with `scarf="#D9C29A"` (`Boards19.tsx:533`).
+5. Caption font Cairo Black (`src/elfahman/lib/cairoFont.ts`, `Captions.tsx`). #19 final voice settings: eleven_v4, voice XFkxnO6GgzVSxqEN2NVq, generations_count 1, audio tags inline, no instruction tag, connector defaults (no speed setting on this connector, so 0.95 cannot be set).
+
+Account before (2026-12-04, `account_get_usage`, before any generation): **25,002 / 131,000 used -> 105,998 left** (Creator, shared with BrainPump).
+Budget for this video: max 1,450; BrainPump reserve 16,000 (after this video at most 1,450 more -> >= 104,548 left: OK).
+Plan: hook test (~62) + hook transcript (~25) + ONE full take (`estimate_only`: **1,333**) = **~1,420**; stop line 1,450. Flow "Elfahman 20 dig through earth" (`tuKyLXK01qQFQEdCWcBs`).
+
+| Item | Model / settings | Generation ID | Credits |
+|---|---|---|---|
+| Hook test 1: line 1 only, sent exactly `إيه اللي هَيِحْصَل لَوْ حَفَرْت لِحَدّ النّاحْيَة التّانْيَة مِنَ الأَرْض؟` (3.84 s) | eleven_v4, Fodoly | PEQgUVDdn9IKXav0Q3cK | 74 |
+| Hook check: independent Scribe transcript (plain audio file) -> "إيه اللي هيحصل لو حفرت لحد الناحية التانية من الأرض؟" (all 10 words right). No 2nd hook test | eleven_scribe_v1 | RpUnTgmFdXht9Y8F2G18 | 21 |
+| Voice: ONE full take of the VOICE TEXT, sent exactly as written (`series/elfahman/videos/20-dig-through-earth/voice.sent.txt`, tashkeel untouched, tags inline as #19, no extra instruction tag) | eleven_v4, Fodoly | kwan3I3eRQxwYGxXtCzE | 1,333 |
+| Word timing / pronunciation check: FREE forced alignment (Scribe wired to the voice node, forced to the sent text): all 165 words matched | eleven_scribe_v1 | o1qpDyPLdtKAH7SharYB | 0 |
+| Pause edit at 1.0x (`tools/pace.py`, boundaries snapped with `scripts/elfahman/snap16.py`): 64.80 s raw -> 64.84 s (sentence gaps 0.37–0.46, comma 0.20–0.24, mystery 0.79, tail 0.40) | no new generation | – | 0 |
+| Pictures: none (حمادة + neighbours = #17 code drawings, mother = #18/#19 `Suad` with beige scarf; Russian crew, drill tower, Earth layers, calendar, thermometer, plate, cap all drawn in code). SFX + bed synthesized (`tools/dig_sfx.py`, `tools/curious_bed.py`) | – | – | 0 |
+| **Episode 20 total** | | | **1,428** |
+
+Account after (2026-12-04, `account_get_usage`): **26,430 / 131,000 used -> 104,570 left** (moved by exactly 1,428; under the 1,450 cap; 104,570 is far above the 16,000 BrainPump reserve).
+Note: the budget is logged here only (not in `docs/budget.md`) because Omar limited this session's writes to `series/elfahman` and `images/elfahman`.
