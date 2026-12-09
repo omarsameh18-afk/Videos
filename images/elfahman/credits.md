@@ -407,3 +407,27 @@ Plan: hook test (~62) + hook transcript (~25) + ONE full take (`estimate_only`: 
 
 Account after (2026-12-04, `account_get_usage`): **26,430 / 131,000 used -> 104,570 left** (moved by exactly 1,428; under the 1,450 cap; 104,570 is far above the 16,000 BrainPump reserve).
 Note: the budget is logged here only (not in `docs/budget.md`) because Omar limited this session's writes to `series/elfahman` and `images/elfahman`.
+
+## Episode 21 — إيه اللي هيحصل لو الدنيا كلها نطت مرة واحدة؟ (2026-12-09)
+
+Reused files located BEFORE any generation (branch `claude/elfahman-21-world-jumps-dnxq0o` fast-forwarded onto the #20 branch `claude/elfahman-earth-core-dig-97oebt`; `main` has no elfahman files):
+1. Character library + study/desk set: `public/elfahman/lib/*.png` + `character.json` (`src/elfahman/lib/Character.tsx`), set `public/elfahman/lib/set_bg.jpg` / `set_fg.png` (`src/elfahman/lib/Set.tsx`).
+2. Video #20 render script/config: `series/elfahman/videos/20-dig-through-earth/code/Dig.tsx` (+ `Boards20.tsx`, `Root20.tsx`, `index.ts`, `stills20.mjs`, `layoutcheck20.mjs`, `wordwidths20.mjs`).
+3. حمادة: the ONE code drawing `Hamada` in `src/elfahman/Boards17.tsx:174` (expressions = `Face` states), used unchanged in #17–#20. There is no raster picture of him; the drawing is the reused picture.
+4. #17's 3 neighbours: `Person` (`v` old / track / cap) in `src/elfahman/Boards17.tsx:229`.
+5. Caption font Cairo Black (`src/elfahman/lib/cairoFont.ts`, `Captions.tsx`). #20 final voice settings: eleven_v4, voice XFkxnO6GgzVSxqEN2NVq, generations_count 1, audio tags inline, no instruction tag, connector defaults.
+
+Account before (2026-12-09, `account_get_usage`, before any generation): **31,744 / 131,000 used -> 99,256 left** (Creator, shared with BrainPump).
+Plan: pre-test lines 1+5 (~150) + its transcript (~25) + ONE full take (`estimate_only`: **1,220**) = **~1,395**; stop line 1,500. Flow "Elfahman 21 everyone jumps" (`5MDzJfWI5HzHiKoWifXS`).
+
+| Item | Model / settings | Generation ID | Credits |
+|---|---|---|---|
+| Pre-test 1: lines 1 + 5, sent exactly `إيه اللي هَيِحْصَل لَوْ الدُّنْيا كُلَّها نَطِّت مَرَّة واحْدَة؟` / `والأَرْض اتْحَرَّكِت… بَسّ أَقَلّ مِن عَرْض ذَرَّة واحْدَة.` (7.28 s) | eleven_v4, Fodoly | NpqOseWGBiSp2C0TthMO | 124 |
+| Pre-test check: independent Scribe transcript (plain audio file) -> all 17 words right on paper. Acoustic check of ذَرَّة: vowel /a/ (F1 peak 728 Hz, not corn's /o/), but onset had NO frication (4–10 kHz ≈ −5 dB vs +25 dB for the س of بسّ) = "darra", not "zarra" | eleven_scribe_v1 | 6j9amo8iKVKtaYNVQra8 | 40 |
+| Pre-test 2 (the last allowed): line 5 only, that one word rewritten as the brief says: `والأَرْض اتْحَرَّكِت… بَسّ أَقَلّ مِن عَرْض زَرَّة واحْدَة.` (4.64 s). Acoustic check (free): voiced frication on the onset (4–10 kHz +20…+25 dB with voicing) + /a/ (F1 637 Hz) = **zarra**. No paid transcript | eleven_v4, Fodoly | 62oEIIf1Ha6lvKq59KZq | 59 |
+| Voice: ONE full take of the VOICE TEXT, sent exactly as written except `ذَرَّة` -> `زَرَّة` (pre-test fix; `series/elfahman/videos/21-everyone-jumps/voice.sent.txt`, tashkeel untouched, tags inline as #20). **63.28 s raw** | eleven_v4, Fodoly | 0OwnaPnYVOQxGM9NPK4Y | 1,220 |
+| Word timing / pronunciation check: FREE forced alignment (Scribe wired to the voice node, forced to the sent text): all 141 words + 10 tag tokens matched | eleven_scribe_v1 | pDluK32rzy7bMnd514dr | 0 |
+| Pictures: none (حمادة + the tracksuit friend = #17 code drawings; crowds, schoolchildren, scientists, insurance man, all objects drawn in code). SFX synthesized | – | – | 0 |
+| **Episode 21 total** | | | **1,443** |
+
+Account after (2026-12-09, `account_get_usage`): **33,187 / 131,000 used -> 97,813 left** (moved by exactly 1,443; under the 1,500 cap; far above the 16,000 reserve). No paid transcript of the full take. Not logged in `docs/budget.md` (BrainPump ledger), as #20.
