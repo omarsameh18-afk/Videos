@@ -11,7 +11,7 @@
 # Leading silence trimmed, --tail after the last word. Writes the edited voice, the Scribe words on the new timeline (removed
 # words dropped), and <out_scribe>.pauses.json (every gap with its kind, for QA).
 # usage: python3 series/elfahman/tools/pace.py <take.mp3> <scribe_take.json> <script.txt> <out_vo.mp3> <out_scribe.json>
-#          [--hook 6] [--straight 104] [--mystery 135:0.8] [--cut 165:179] [--tail 0.4] [--set 75:0.3]
+#          [--zone 12.4:16.6:-60] [--hook 6] [--straight 104] [--mystery 135:0.8] [--cut 165:179] [--tail 0.4] [--set 75:0.3]
 import argparse, json, re, subprocess
 import numpy as np
 
@@ -23,6 +23,7 @@ ap.add_argument('--sent-min', type=float, default=0.38); ap.add_argument('--sent
 ap.add_argument('--comma-min', type=float, default=0.15); ap.add_argument('--comma-max', type=float, default=0.25)
 ap.add_argument('--mid-max', type=float, default=0.15); ap.add_argument('--straight-gap', type=float, default=0.05)
 ap.add_argument('--thr', type=float, default=-40.0)
+ap.add_argument('--zone', default='', help='a:b:thr,... use another silence threshold between a and b s of the take (episode 21: whispered words / soft laughs quieter than -40 dB)')
 ap.add_argument('--dots-min', type=float, default=None); ap.add_argument('--dots-max', type=float, default=None)  # '…' beat (episode 15); default: mid rule
 ap.add_argument('--set', default='', help='b:len,... set the gap after word b to len s (a gap whose kept ends hold a soft breath tail)')
 A = ap.parse_args()
@@ -32,11 +33,14 @@ dur = len(a) / SR
 win, hop = int(0.010 * SR), int(0.0025 * SR)
 n = (len(a) - win) // hop
 db = np.array([10 * np.log10((a[i * hop:i * hop + win] ** 2).mean() + 1e-12) for i in range(n)])
+thr = np.full(n, A.thr)
+for z in [z for z in A.zone.split(',') if z]:
+    za, zb, zt = map(float, z.split(':')); thr[int(za * SR / hop):int(zb * SR / hop)] = zt
 runs, i = [], 0
 while i < n:
-    if db[i] < A.thr:
+    if db[i] < thr[i]:
         j = i
-        while j < n and db[j] < A.thr: j += 1
+        while j < n and db[j] < thr[j]: j += 1
         s, e = i * hop / SR, ((j - 1) * hop + win) / SR
         if e - s >= 0.04: runs.append([s, e])
         i = j
