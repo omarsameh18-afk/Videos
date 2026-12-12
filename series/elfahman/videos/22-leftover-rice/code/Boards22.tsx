@@ -881,6 +881,8 @@ const B16: React.FC<BoardProps> = ({t, b0}) => {
     <Scene bg={KITCHEN}>
       {Array.from({length: 16}, (_, r) => <line key={`r${r}`} x1={0} y1={r * 90} x2={W} y2={r * 90} stroke="#E2CDA5" strokeWidth={3} />)}
       <Glow x={540} y={500} r={700} c="#FFF6D8" o={0.6} id="b16" />
+      {/* before the first card: the rice itself, a big steaming dish (it makes way for the cards on "في ساعة") */}
+      {t < e[0] + 0.25 && <g transform={`translate(540 520) scale(${2.6 * (t < e[0] ? popIn(t + 0.3) : 1 - easeIn(seg(t, e[0], e[0] + 0.25)))})`}><Dish t={t} /></g>}
       <Card x={pos[0][0]} y={pos[0][1]} s={popIn(t - e[0])} label="في ساعة" icon={<IconStopwatch />} extra={<g transform="translate(30 20)"><Dish t={t} /></g>} chk={popIn(t - e[0] - 0.2)} />
       <Card x={pos[1][0]} y={pos[1][1]} s={popIn(t - e[1])} label="التلاجة" icon={<IconSnow />} extra={<g transform="translate(20 10) scale(0.5)"><Fridge x={-60} y={-130} w={170} h={260} door={0} /></g>} chk={popIn(t - e[1] - 0.2)} />
       <Card x={pos[2][0]} y={pos[2][1]} s={popIn(t - e[2])} label="في يوم" icon={<IconCal />} chk={popIn(t - e[2] - 0.2)} />

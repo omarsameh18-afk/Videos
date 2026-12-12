@@ -457,3 +457,7 @@ Account after (2026-12-12, `account_get_usage`): **40,411 / 131,000 used -> 90,5
 **STOPPED (duration rule):** pause edit at 1.0x (`tools/pace.py`, silence only) with natural gaps inside the brief's ranges (sentence 0.38–0.48, comma 0.17–0.25,
 "…" 0.25–0.35, mystery 0.80, tail 0.40) = **74.07 s** (> 72 s). Only with EVERY gap at the brief's minimum (0.35 / 0.15 / 0.25 / mystery 0.70) would it be
 71.10 s; that is shortening gaps to fit, which the brief forbids, so nothing was rendered. Both versions are saved for Omar's decision.
+**Omar's decision (2026-12-12):** use the natural-gap version (limit 76 s for this video), no new take, no cut. Built and rendered with 0 new credits:
+final `elfahman-22-leftover-rice.mp4` 74.60 s, 60 fps, −14.3 LUFS (silence-only edits: one missing sentence gap filled, 4 short sentence gaps lengthened to
+0.38 s; line gain only). Account after the build (`account_get_usage`): **40,411 / 131,000 used (unchanged)**. **Episode 22 total: 848.**
+
