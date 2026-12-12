@@ -144,7 +144,7 @@ export const Germ: React.FC<{x: number; y: number; s: number; t: number; eyes?: 
 // ================================================================== kitchen props
 // big Egyptian aluminium pot of white rice. (x, y) = centre of the rim; w = rim width. lid 0..1 (0 shut, 1 tilted open on the right),
 // lidOff hides the lid; glow 0..1 = green poison glow on the rice; note = the paper "الجمعة"; boil 0..1 = water bubbling over
-const Pot: React.FC<{x: number; y: number; w: number; t: number; lid?: number; lidOff?: boolean; glow?: number; note?: boolean; steam?: number; boil?: number; peek?: React.ReactNode; id: string; sk?: number}> =
+export const Pot: React.FC<{x: number; y: number; w: number; t: number; lid?: number; lidOff?: boolean; glow?: number; note?: boolean; steam?: number; boil?: number; peek?: React.ReactNode; id: string; sk?: number}> =
 ({x, y, w, t, lid = 0, lidOff = false, glow = 0, note = false, steam = 0, boil = 0, peek, id, sk = 1}) => {
   const h = w * 0.6, rx = w / 2, ry = w * 0.13;
   const jig = boil * Math.sin(t * 40) * 2;
