@@ -1,0 +1,6 @@
+sentence  n=22  0.35-0.47  avg 0.39
+comma     n= 9  0.17-0.24  avg 0.21
+mystery   n= 1  0.78-0.78  avg 0.78
+straight  n= 0  0.00-0.00  avg 0.00
+mid/hook  max 0.38
+longest silence outside the mystery pause: 0.47 s; leading silence 0.00; end silence 0.40
