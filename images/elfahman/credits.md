@@ -431,3 +431,29 @@ Plan: pre-test lines 1+5 (~150) + its transcript (~25) + ONE full take (`estimat
 | **Episode 21 total** | | | **1,443** |
 
 Account after (2026-12-09, `account_get_usage`): **33,187 / 131,000 used -> 97,813 left** (moved by exactly 1,443; under the 1,500 cap; far above the 16,000 reserve). No paid transcript of the full take. Not logged in `docs/budget.md` (BrainPump ledger), as #20.
+
+## Episode 22 — رز امبارح ممكن يسممك… حتى لو سخنته! (2026-12-12) — STOPPED at the duration rule
+
+Reused files located BEFORE any generation (branch `claude/elfahman-22-leftover-rice` started from the #21 branch `claude/elfahman-21-world-jumps-dnxq0o`; the default branch has no elfahman files):
+1. Character library + study/desk set: `public/elfahman/lib/*.png` + `character.json` (`src/elfahman/lib/Character.tsx`), set `public/elfahman/lib/set_bg.jpg` / `set_fg.png` (`src/elfahman/lib/Set.tsx`).
+2. Video #21 render script/config: `series/elfahman/videos/21-everyone-jumps/code/Jumps.tsx` (HOOK CARD = `HookCard`, layout block, camera) + `Boards21.tsx`, `Root21.tsx`, `index.ts`, `stills21.mjs`, `layoutcheck21.mjs`, `wordwidths21.mjs`.
+3. حمادة: the ONE code drawing `Hamada` in `src/elfahman/Boards17.tsx:174` (expressions = `Face` states), used unchanged in #17–#21. No raster picture of him exists.
+4. Caption font Cairo Black (`src/elfahman/lib/cairoFont.ts`, `Captions.tsx`); #21 final voice settings: eleven_v4, voice XFkxnO6GgzVSxqEN2NVq, generations_count 1, audio tags inline, no instruction tag, connector defaults.
+5. This file.
+
+Account before (2026-12-12, `account_get_usage`, before any generation): **39,563 / 131,000 used -> 91,437 left** (Creator, shared with another channel).
+Plan: pre-test lines 5+11 (~100) + its transcript + ONE full take (`estimate_only`: **698**) = ~850; stop line 1,800. Flow "Elfahman 22 leftover rice" (`dM65SZvS8S4mB5obmxcd`).
+
+| Item | Model / settings | Generation ID | Credits |
+|---|---|---|---|
+| Pre-test 1: lines 5 + 11, sent exactly (`series/elfahman/videos/22-leftover-rice/pretest1.sent.txt`), 9.92 s | eleven_v4, Fodoly | 5zo6Y4SEpDRRJlMIRtAJ | 95 |
+| Pre-test check: independent Scribe transcript (plain audio file) -> "الأرز وهو ني فيه ميكروب اسمه Bacillus cereus مستخبي جوة بذرة لابسة درع. السم ده لو غليته ساعتين مش بيتأثر ولا حتى بالـ microwave": all checked words right, no 2nd pre-test. (Estimate said 3; charged 55.) | eleven_scribe_v1 | Nt0FRyDmFZjSprsyAGei | 55 |
+| Voice: ONE full take of the VOICE TEXT, sent exactly as written (`series/elfahman/videos/22-leftover-rice/voice.sent.txt`, tashkeel untouched, tags inline as #21). **75.28 s raw** | eleven_v4, Fodoly | bPSDvILQuO5Gg4OpAzvc | 698 |
+| Word timing / pronunciation check: FREE forced alignment (Scribe wired to the voice node): all 174 script words + 7 tags matched | eleven_scribe_v1 | KobBDtlCJ9yXTQv26mxG | 0 |
+| Pictures: none (حمادة = #17 code drawing; everything else would be drawn in code) | – | – | 0 |
+| **Episode 22 total** | | | **848** |
+
+Account after (2026-12-12, `account_get_usage`): **40,411 / 131,000 used -> 90,589 left** (moved by exactly 848). No paid transcript of the full take.
+**STOPPED (duration rule):** pause edit at 1.0x (`tools/pace.py`, silence only) with natural gaps inside the brief's ranges (sentence 0.38–0.48, comma 0.17–0.25,
+"…" 0.25–0.35, mystery 0.80, tail 0.40) = **74.07 s** (> 72 s). Only with EVERY gap at the brief's minimum (0.35 / 0.15 / 0.25 / mystery 0.70) would it be
+71.10 s; that is shortening gaps to fit, which the brief forbids, so nothing was rendered. Both versions are saved for Omar's decision.
