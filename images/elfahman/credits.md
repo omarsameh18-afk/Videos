@@ -484,3 +484,4 @@ Plan: pre-test lines 7+17 + its transcript + ONE full take (`estimate_only`: **6
 | **Episode 23 total** | | | **757** |
 
 Account after (2026-12-14, `account_get_usage`): **44,296 / 131,000 used -> 86,704 left** (moved by exactly 757; under the 1,900 stop line; far above the 16,000 reserve). No paid transcript of the full take.
+Build, render and thumbnail: 0 credits. Account after the build (`account_get_usage`): **44,296 / 131,000 used (unchanged) -> 86,704 left**. **Episode 23 total: 757.**
