@@ -461,3 +461,26 @@ Account after (2026-12-12, `account_get_usage`): **40,411 / 131,000 used -> 90,5
 final `elfahman-22-leftover-rice.mp4` 74.60 s, 60 fps, −14.3 LUFS (silence-only edits: one missing sentence gap filled, 4 short sentence gaps lengthened to
 0.38 s; line gain only). Account after the build (`account_get_usage`): **40,411 / 131,000 used (unchanged)**. **Episode 22 total: 848.**
 
+
+## Episode 23 — الدش السخن في الشتا… ممكن يكون آخر دش! (2026-12-14)
+
+Reused files located BEFORE any generation (branch `claude/sharp-faraday-f2vgj0` restarted from the #22 branch `claude/elfahman-22-leftover-rice`; the default branch has no elfahman files):
+1. Character library + study/desk set: `public/elfahman/lib/*.png` + `character.json` (`src/elfahman/lib/Character.tsx`), set `public/elfahman/lib/set_bg.jpg` / `set_fg.png` (`src/elfahman/lib/Set.tsx`).
+2. Video #22 render script/config: `series/elfahman/videos/22-leftover-rice/code/Rice.tsx` (HOOK CARD, layout block, camera) + `Boards22.tsx`, `Root22.tsx`, `index.ts`, `stills22.mjs`, `layoutcheck22.mjs`, `wordwidths22.mjs`, `thumb22.mjs`.
+3. حمادة: the ONE code drawing `Hamada` in `src/elfahman/Boards17.tsx` (expressions = `Face` states), used unchanged in #17–#22. No raster picture of him exists.
+4. Caption font Cairo Black (`src/elfahman/lib/cairoFont.ts`); #22 final voice settings: eleven_v4, voice XFkxnO6GgzVSxqEN2NVq, generations_count 1, audio tags inline, connector defaults.
+5. This file.
+
+Account before (2026-12-14, `account_get_usage`, before any generation): **43,539 / 131,000 used -> 87,461 left** (matches Omar's reading).
+Plan: pre-test lines 7+17 + its transcript + ONE full take (`estimate_only`: **625**) ≈ 770; stop line 1,900. Flow "Elfahman 23 gas heater" (`38UTgMgdi7fb3YcYlZtg`).
+
+| Item | Model / settings | Generation ID | Credits |
+|---|---|---|---|
+| Pre-test 1: lines 7 + 17, sent exactly (`series/elfahman/videos/23-gas-heater/pretest1.sent.txt`), 9.04 s | eleven_v4, Fodoly | kbl3oDtriXB0WRZIpqUA | 82 |
+| Pre-test check: independent Scribe transcript (plain audio file) -> all checked words right on paper (تجوع، بتطلع، أول أكسيد الكربون، بطل تنس، عالمي، أستراليا، المفتوحة، صاحبه) except كسب written "كاس". Free acoustic check of كِسِب (5.60–5.86 s): k burst, short vowel F1 ≈ 400 Hz (= /i/, not /aː/), strong /s/, closure + weak release (= /b/) -> said "kiseb" fast; "كاس" = the transcriber's "كأس" bias. No 2nd pre-test. (Estimate said 3; charged 50.) | eleven_scribe_v1 | wRJP5AXXl9GRihkP9517 | 50 |
+| Voice: ONE full take of the VOICE TEXT, sent exactly as written (`series/elfahman/videos/23-gas-heater/voice.sent.txt`, tashkeel untouched, tags inline as #22). **70.56 s raw** | eleven_v4, Fodoly | rWz2UDOBC1Rzt1LDBiDM | 625 |
+| Word timing / pronunciation check: FREE forced alignment (Scribe wired to the voice node): all 157 script words + 11 tag tokens matched | eleven_scribe_v1 | I183KxYWxKY0qvurO0q1 | 0 |
+| Pictures: none (حمادة = #17 code drawing; everything else drawn in code). SFX synthesized | – | – | 0 |
+| **Episode 23 total** | | | **757** |
+
+Account after (2026-12-14, `account_get_usage`): **44,296 / 131,000 used -> 86,704 left** (moved by exactly 757; under the 1,900 stop line; far above the 16,000 reserve). No paid transcript of the full take.
