@@ -590,13 +590,14 @@ export const B12: React.FC<BoardProps & {tq?: number}> = ({t, tq = t}) => (
 const DOORF = {x: 330, y: 170, w: 420, h: 820};
 const B13: React.FC<BoardProps> = ({t, b0}) => {
   const eDoor = wi(104) - b0;
-  const gone = easeIn(seg(t, eDoor - 0.35, eDoor - 0.05));
-  const drop = seg(t, eDoor, eDoor + 0.3);
+  // the falling door pushes the "؟" out (no empty board in between)
+  const drop = seg(t, eDoor - 0.12, eDoor + 0.3);
+  const dy = lerp(-1050, 0, easeIn(drop));
+  const gone = easeIn(seg(t, eDoor + 0.02, eDoor + 0.24));
   const land = t > eDoor + 0.3 ? 1 - 0.06 * wobble(t - eDoor - 0.3, 3, 7) : 1;
-  const dy = lerp(-1300, 0, easeIn(drop));
   return (
     <Scene bg={PAPER}>
-      {gone < 1 && <g opacity={1 - gone} transform={`translate(0 ${-200 * gone})`}><B12Inner t={t} /></g>}
+      {gone < 1 && <g opacity={1 - gone} transform={`translate(0 ${520 * gone})`}><B12Inner t={t} /></g>}
       {drop > 0 && <g transform={`translate(540 ${990 + dy}) scale(1 ${land}) translate(-540 -990)`}>
         <Door x={DOORF.x} y={DOORF.y} w={DOORF.w} h={DOORF.h} open={0} t={t} />
       </g>}

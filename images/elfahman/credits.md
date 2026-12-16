@@ -510,3 +510,5 @@ Plan (`estimate_only`): HAND A 337 + HAND B edit ~337 + pre-test ~150 + its tran
 | **Episode 24 total** | | | **1,346** |
 
 Account after (2026-12-16, `account_get_usage`): **49,554 / 131,000 used -> 81,446 left** (moved by exactly 1,346; under the 3,300 cap; far above the 16,000 reserve). No paid transcript of the full take. Not logged in `docs/budget.md` (BrainPump ledger), as #20–#23.
+Build, render (one render + a 2.5 s picture-only segment re-render spliced in after QA: the board was empty for ~0.2 s at 43.5 s) and thumbnail: 0 credits.
+Account after the build (`account_get_usage`): **49,554 / 131,000 used (unchanged) -> 81,446 left**. **Episode 24 total: 1,346.**
