@@ -485,3 +485,28 @@ Plan: pre-test lines 7+17 + its transcript + ONE full take (`estimate_only`: **6
 
 Account after (2026-12-14, `account_get_usage`): **44,296 / 131,000 used -> 86,704 left** (moved by exactly 757; under the 1,900 stop line; far above the 16,000 reserve). No paid transcript of the full take.
 Build, render and thumbnail: 0 credits. Account after the build (`account_get_usage`): **44,296 / 131,000 used (unchanged) -> 86,704 left**. **Episode 23 total: 757.**
+
+
+## Episode 24 — صباع الهيتش هايكر (2026-12-16)
+
+Reused files located BEFORE any generation (branch `claude/quirky-shannon-paj4h8` fast-forwarded onto the #23 branch `claude/sharp-faraday-f2vgj0`; the default branch has no elfahman files):
+1. Character library + study/desk set: `public/elfahman/lib/*.png` + `character.json` (`src/elfahman/lib/Character.tsx`), set `public/elfahman/lib/set_bg.jpg` / `set_fg.png` (`src/elfahman/lib/Set.tsx`).
+2. Video #23 render script/config: `series/elfahman/videos/23-gas-heater/code/Gas.tsx` (HOOK CARD `HookCard`, layout block, camera) + `Boards23.tsx`, `Root23.tsx`, `index.ts`, `stills23.mjs`, `layoutcheck23.mjs`, `wordwidths23.mjs`, `thumb23.mjs`.
+3. حمادة: the ONE code drawing `Hamada` in `src/elfahman/Boards17.tsx` (expressions = `Face` states), used unchanged in #17–#23. No raster picture of him exists.
+4. Caption font Cairo Black (`src/elfahman/lib/cairoFont.ts`); #23 final voice settings: eleven_v4, voice XFkxnO6GgzVSxqEN2NVq, generations_count 1, audio tags inline, connector defaults (no [whispers] copied: NO WHISPER RULE).
+5. This file. Earlier prop pictures: gpt-image-2.5-sunburst, magenta background, keyed (`tools/prep_props.py`).
+
+Account before (2026-12-16, `account_get_usage`, before any generation): **48,208 / 131,000 used -> 82,792 left** (matches Omar's reading).
+Plan (`estimate_only`): HAND A 337 + HAND B edit ~337 + pre-test ~150 + its transcript + ONE full take **645** ≈ 1,550; hard cap 3,300. Flow "Elfahman 24 hitchhiker thumb" (`wCwmaguU9OFOyxP12u4h`).
+
+| Item | Model / settings | Generation ID | Credits |
+|---|---|---|---|
+| HAND A "normal": one right hand, thumbs-up in side profile, warm brown skin, 4 folded fingers, nail on the side away from the fingers, magenta, keyed. Anatomy check: 1 thumb + 4 fingers, nail correct, one top-joint crease -> PASS | gpt-image-2.5-sunburst, 1K, high, 1:1, 1 generation | j1WCP1BUfODT9Z8iEJmq | 169 |
+| HAND B "hitchhiker": EDIT of HAND A (wired as reference): only the top segment bends back ~65–70° toward the nail side, away from the fingers. Everything below the top joint identical to A (pixel diff below y 300: 781 px of edge noise). Anatomy check -> PASS | gpt-image-2.5-sunburst edit, 1K, high, 1:1, 1 generation | UTm1PjpwTSjvKTiyCgdu | 290 |
+| Pre-test 1: lines 1 + 5 + 15 + 16, sent exactly (`series/elfahman/videos/24-hitchhiker-thumb/pretest1.sent.txt`), 17.3 s | eleven_v4, Fodoly | 4aNqiOGsljCkgKMwtjP5 | 147 |
+| Pre-test check: independent Scribe transcript (plain audio file): "صباعك الكبير بيرجع لورا كده. جرب دلوقتي. ده اسمه صباع الـ Hitchhiker. مفصل صباعك زي مفصلة الباب، وحواليه أربطة شغالة زي ستوبر بتقول له لحد هنا وبس. وعند حمادة الستوبر ده مرخي شوية، فالباب فتح على الآخر." -> every checked word right, no 2nd pre-test. (Estimate said 6; charged 95.) | eleven_scribe_v1 | vIoao1k2XtClDwUknwdv | 95 |
+| Voice: ONE full take of the VOICE TEXT, sent exactly as written (`series/elfahman/videos/24-hitchhiker-thumb/voice.sent.txt`, tashkeel untouched, tags inline as #23, no whisper tag). **67.76 s raw** | eleven_v4, Fodoly | KwTSrzalEeKdCAAHvrSi | 645 |
+| Word timing / pronunciation check: FREE forced alignment (Scribe wired to the voice node): all 162 script words + 7 tag tokens matched | eleven_scribe_v1 | 9AX1ZlNiWMYy2xGa6YWQ | 0 |
+| **Episode 24 total** | | | **1,346** |
+
+Account after (2026-12-16, `account_get_usage`): **49,554 / 131,000 used -> 81,446 left** (moved by exactly 1,346; under the 3,300 cap; far above the 16,000 reserve). No paid transcript of the full take. Not logged in `docs/budget.md` (BrainPump ledger), as #20–#23.

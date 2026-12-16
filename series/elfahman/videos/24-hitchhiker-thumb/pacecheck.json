@@ -1,0 +1,672 @@
+[
+ {
+  "b": 0,
+  "kind": "hook",
+  "own": 0.052,
+  "len": 0.03,
+  "at": 0.546,
+  "after": "صباعك",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 4,
+  "kind": "sentence",
+  "own": 0.466,
+  "len": 0.4,
+  "at": 1.811,
+  "after": "كده؟",
+  "measured": 0.388,
+  "start": 1.818
+ },
+ {
+  "b": 6,
+  "kind": "sentence",
+  "own": 0.551,
+  "len": 0.48,
+  "at": 2.76,
+  "after": "دلوقتي!",
+  "measured": 0.474,
+  "start": 2.764
+ },
+ {
+  "b": 10,
+  "kind": "comma",
+  "own": 0.461,
+  "len": 0.25,
+  "at": 4.562,
+  "after": "لايك،",
+  "measured": 0.196,
+  "start": 4.615
+ },
+ {
+  "b": 15,
+  "kind": "mid",
+  "own": 0.155,
+  "len": 0.15,
+  "at": 6.373,
+  "after": "فوق",
+  "measured": 0.143,
+  "start": 6.378
+ },
+ {
+  "b": 16,
+  "kind": "sentence",
+  "own": 0.511,
+  "len": 0.48,
+  "at": 6.835,
+  "after": "لورا.",
+  "measured": 0.461,
+  "start": 6.851
+ },
+ {
+  "b": 19,
+  "kind": "comma",
+  "own": 0.14,
+  "len": 0.18,
+  "at": 8.28,
+  "after": "الناس،",
+  "measured": 0.165,
+  "start": 8.293
+ },
+ {
+  "b": 22,
+  "kind": "sentence",
+  "own": 0.546,
+  "len": 0.48,
+  "at": 9.206,
+  "after": "بتتحرك.",
+  "measured": 0.396,
+  "start": 9.286
+ },
+ {
+  "b": 25,
+  "kind": "mid",
+  "own": 0.057,
+  "len": 0.057,
+  "at": 10.344,
+  "after": "من",
+  "measured": 0.052,
+  "start": 10.349
+ },
+ {
+  "b": 28,
+  "kind": "dots",
+  "own": 0.277,
+  "len": 0.277,
+  "at": 11.409,
+  "after": "تقريبا…",
+  "measured": 0.262,
+  "start": 11.417
+ },
+ {
+  "b": 31,
+  "kind": "mid",
+  "own": 0.077,
+  "len": 0.077,
+  "at": 12.831,
+  "after": "زي",
+  "measured": 0.06,
+  "start": 12.846
+ },
+ {
+  "b": 32,
+  "kind": "sentence",
+  "own": 0.382,
+  "len": 0.42,
+  "at": 13.238,
+  "after": "الخطاف!",
+  "measured": 0.377,
+  "start": 13.275
+ },
+ {
+  "b": 34,
+  "kind": "mid",
+  "own": 0.095,
+  "len": 0.095,
+  "at": 14.189,
+  "after": "اسمه",
+  "measured": 0.075,
+  "start": 14.197
+ },
+ {
+  "b": 37,
+  "kind": "sentence",
+  "own": 0.586,
+  "len": 0.55,
+  "at": 15.167,
+  "after": "هايكر.",
+  "measured": 0.382,
+  "start": 15.332
+ },
+ {
+  "b": 40,
+  "kind": "comma",
+  "own": 0.22,
+  "len": 0.22,
+  "at": 16.508,
+  "after": "ده،",
+  "measured": 0.208,
+  "start": 16.517
+ },
+ {
+  "b": 43,
+  "kind": "mid",
+  "own": 0.09,
+  "len": 0.09,
+  "at": 17.318,
+  "after": "على",
+  "measured": 0.084,
+  "start": 17.323
+ },
+ {
+  "b": 46,
+  "kind": "dots",
+  "own": 0.234,
+  "len": 0.25,
+  "at": 18.578,
+  "after": "بصباعه…",
+  "measured": 0.277,
+  "start": 18.562
+ },
+ {
+  "b": 49,
+  "kind": "mid",
+  "own": 0.075,
+  "len": 0.075,
+  "at": 20.674,
+  "after": "يوصله",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 50,
+  "kind": "sentence",
+  "own": 0.389,
+  "len": 0.43,
+  "at": 20.853,
+  "after": "ببلاش.",
+  "measured": 0.381,
+  "start": 20.893
+ },
+ {
+  "b": 52,
+  "kind": "dots",
+  "own": 0.277,
+  "len": 0.277,
+  "at": 21.932,
+  "after": "جرب…",
+  "measured": 0.247,
+  "start": 21.96
+ },
+ {
+  "b": 54,
+  "kind": "sentence",
+  "own": 0.409,
+  "len": 0.409,
+  "at": 22.884,
+  "after": "منهم!",
+  "measured": 0.392,
+  "start": 22.901
+ },
+ {
+  "b": 57,
+  "kind": "sentence",
+  "own": 0.339,
+  "len": 0.38,
+  "at": 24.032,
+  "after": "هو؟",
+  "measured": 0.353,
+  "start": 24.054
+ },
+ {
+  "b": 58,
+  "kind": "comma",
+  "own": 0.165,
+  "len": 0.165,
+  "at": 24.729,
+  "after": "قال:",
+  "measured": 0.156,
+  "start": 24.735
+ },
+ {
+  "b": 62,
+  "kind": "sentence",
+  "own": 0.447,
+  "len": 0.447,
+  "at": 25.986,
+  "after": "زيادة.",
+  "measured": 0.367,
+  "start": 26.063
+ },
+ {
+  "b": 63,
+  "kind": "comma",
+  "own": 0.374,
+  "len": 0.25,
+  "at": 26.579,
+  "after": "لأ،",
+  "measured": 0.208,
+  "start": 26.615
+ },
+ {
+  "b": 69,
+  "kind": "sentence",
+  "own": 0.489,
+  "len": 0.48,
+  "at": 28.353,
+  "after": "بالظبط.",
+  "measured": 0.477,
+  "start": 28.355
+ },
+ {
+  "b": 70,
+  "kind": "comma",
+  "own": 0.187,
+  "len": 0.187,
+  "at": 29.172,
+  "after": "قال:",
+  "measured": 0.166,
+  "start": 29.189
+ },
+ {
+  "b": 72,
+  "kind": "sentence",
+  "own": 0.352,
+  "len": 0.38,
+  "at": 29.966,
+  "after": "وراثة.",
+  "measured": 0.371,
+  "start": 29.974
+ },
+ {
+  "b": 73,
+  "kind": "comma",
+  "own": 0.155,
+  "len": 0.19,
+  "at": 30.727,
+  "after": "ماشي،",
+  "measured": 0.166,
+  "start": 30.736
+ },
+ {
+  "b": 77,
+  "kind": "sentence",
+  "own": 0.412,
+  "len": 0.412,
+  "at": 31.838,
+  "after": "دي.",
+  "measured": 0.388,
+  "start": 31.861
+ },
+ {
+  "b": 81,
+  "kind": "comma",
+  "own": 0.15,
+  "len": 0.18,
+  "at": 33.571,
+  "after": "وأم،",
+  "measured": 0.173,
+  "start": 33.576
+ },
+ {
+  "b": 82,
+  "kind": "mid",
+  "own": 0.065,
+  "len": 0.065,
+  "at": 33.931,
+  "after": "الاتنين",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 84,
+  "kind": "dots",
+  "own": 0.287,
+  "len": 0.287,
+  "at": 34.981,
+  "after": "بيرجع…",
+  "measured": 0.254,
+  "start": 35.01
+ },
+ {
+  "b": 87,
+  "kind": "sentence",
+  "own": 0.307,
+  "len": 0.38,
+  "at": 36.66,
+  "after": "مستقيم!",
+  "measured": 0.366,
+  "start": 36.672
+ },
+ {
+  "b": 89,
+  "kind": "mid",
+  "own": 0.08,
+  "len": 0.08,
+  "at": 37.643,
+  "after": "إيدك",
+  "measured": 0.058,
+  "start": 37.661
+ },
+ {
+  "b": 91,
+  "kind": "dots",
+  "own": 0.302,
+  "len": 0.302,
+  "at": 38.12,
+  "after": "كده…",
+  "measured": 0.278,
+  "start": 38.128
+ },
+ {
+  "b": 96,
+  "kind": "comma",
+  "own": 0.165,
+  "len": 0.19,
+  "at": 39.808,
+  "after": "بيرجع،",
+  "measured": 0.171,
+  "start": 39.826
+ },
+ {
+  "b": 98,
+  "kind": "sentence",
+  "own": 0.504,
+  "len": 0.48,
+  "at": 40.542,
+  "after": "لأ!",
+  "measured": 0.468,
+  "start": 40.551
+ },
+ {
+  "b": 101,
+  "kind": "mystery",
+  "own": 0.377,
+  "len": 0.8,
+  "at": 41.838,
+  "after": "فين؟",
+  "measured": 0.788,
+  "start": 41.848
+ },
+ {
+  "b": 102,
+  "kind": "dots",
+  "own": 0.294,
+  "len": 0.294,
+  "at": 43.034,
+  "after": "السر…",
+  "measured": 0.268,
+  "start": 43.045
+ },
+ {
+  "b": 105,
+  "kind": "sentence",
+  "own": 0.599,
+  "len": 0.48,
+  "at": 43.753,
+  "after": "بيتك.",
+  "measured": 0.472,
+  "start": 43.76
+ },
+ {
+  "b": 107,
+  "kind": "mid",
+  "own": 0.082,
+  "len": 0.082,
+  "at": 44.976,
+  "after": "صباعك",
+  "measured": 0.068,
+  "start": 44.991
+ },
+ {
+  "b": 109,
+  "kind": "mid",
+  "own": 0.08,
+  "len": 0.08,
+  "at": 45.727,
+  "after": "مفصلة",
+  "measured": 0.047,
+  "start": 45.74
+ },
+ {
+  "b": 110,
+  "kind": "comma",
+  "own": 0.389,
+  "len": 0.25,
+  "at": 46.043,
+  "after": "الباب،",
+  "measured": 0.239,
+  "start": 46.053
+ },
+ {
+  "b": 114,
+  "kind": "mid",
+  "own": 0.077,
+  "len": 0.077,
+  "at": 48.117,
+  "after": "زي",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 115,
+  "kind": "dots",
+  "own": 0.244,
+  "len": 0.25,
+  "at": 48.264,
+  "after": "الستوبر…",
+  "measured": 0.233,
+  "start": 48.276
+ },
+ {
+  "b": 116,
+  "kind": "comma",
+  "own": 0.205,
+  "len": 0.205,
+  "at": 48.975,
+  "after": "بتقوله:",
+  "measured": 0.197,
+  "start": 48.98
+ },
+ {
+  "b": 118,
+  "kind": "mid",
+  "own": 0.127,
+  "len": 0.127,
+  "at": 49.886,
+  "after": "هنا",
+  "measured": 0.119,
+  "start": 49.893
+ },
+ {
+  "b": 119,
+  "kind": "sentence",
+  "own": 0.362,
+  "len": 0.38,
+  "at": 50.44,
+  "after": "وبس.",
+  "measured": 0.362,
+  "start": 50.457
+ },
+ {
+  "b": 121,
+  "kind": "comma",
+  "own": 0.187,
+  "len": 0.187,
+  "at": 51.495,
+  "after": "حمادة،",
+  "measured": 0.173,
+  "start": 51.508
+ },
+ {
+  "b": 122,
+  "kind": "mid",
+  "own": 0.05,
+  "len": 0.05,
+  "at": 52.012,
+  "after": "الستوبر",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 123,
+  "kind": "mid",
+  "own": 0.09,
+  "len": 0.09,
+  "at": 52.378,
+  "after": "ده",
+  "measured": 0.081,
+  "start": 52.382
+ },
+ {
+  "b": 125,
+  "kind": "dots",
+  "own": 0.289,
+  "len": 0.289,
+  "at": 53.137,
+  "after": "شوية…",
+  "measured": 0.239,
+  "start": 53.163
+ },
+ {
+  "b": 129,
+  "kind": "sentence",
+  "own": 0.364,
+  "len": 0.42,
+  "at": 54.718,
+  "after": "الآخر!",
+  "measured": 0.39,
+  "start": 54.747
+ },
+ {
+  "b": 133,
+  "kind": "comma",
+  "own": 0.17,
+  "len": 0.17,
+  "at": 56.283,
+  "after": "زيادة،",
+  "measured": 0.161,
+  "start": 56.291
+ },
+ {
+  "b": 135,
+  "kind": "mid",
+  "own": 0.045,
+  "len": 0.045,
+  "at": 57.034,
+  "after": "صباع",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 136,
+  "kind": "sentence",
+  "own": 0.367,
+  "len": 0.46,
+  "at": 57.258,
+  "after": "مكسور.",
+  "measured": 0.374,
+  "start": 57.338
+ },
+ {
+  "b": 140,
+  "kind": "comma",
+  "own": 0.304,
+  "len": 0.25,
+  "at": 58.813,
+  "after": "زيادة،",
+  "measured": 0.158,
+  "start": 58.903
+ },
+ {
+  "b": 141,
+  "kind": "mid",
+  "own": 0.135,
+  "len": 0.135,
+  "at": 59.597,
+  "after": "وغالبا",
+  "measured": 0.126,
+  "start": 59.603
+ },
+ {
+  "b": 143,
+  "kind": "mid",
+  "own": 0.155,
+  "len": 0.15,
+  "at": 60.355,
+  "after": "بيوجع",
+  "measured": 0.138,
+  "start": 60.367
+ },
+ {
+  "b": 145,
+  "kind": "sentence",
+  "own": 0.464,
+  "len": 0.464,
+  "at": 60.979,
+  "after": "بيضر.",
+  "measured": 0.385,
+  "start": 61.057
+ },
+ {
+  "b": 151,
+  "kind": "comma",
+  "own": 0.239,
+  "len": 0.239,
+  "at": 62.792,
+  "after": "الأربعة،",
+  "measured": 0.227,
+  "start": 62.803
+ },
+ {
+  "b": 153,
+  "kind": "mid",
+  "own": 0.05,
+  "len": 0.05,
+  "at": 63.391,
+  "after": "عرفت",
+  "measured": 0.04,
+  "start": 63.398
+ },
+ {
+  "b": 154,
+  "kind": "sentence",
+  "own": 0.469,
+  "len": 0.469,
+  "at": 63.68,
+  "after": "السبب.",
+  "measured": 0.37,
+  "start": 63.776
+ },
+ {
+  "b": 157,
+  "kind": "dots",
+  "own": 0.234,
+  "len": 0.25,
+  "at": 65.06,
+  "after": "منهم…",
+  "measured": 0.239,
+  "start": 65.07
+ },
+ {
+  "b": 159,
+  "kind": "sentence",
+  "own": 0.451,
+  "len": 0.451,
+  "at": 65.881,
+  "after": "الفيديو.",
+  "measured": 0.353,
+  "start": 65.98
+ },
+ {
+  "b": 160,
+  "kind": "mid",
+  "own": 0.195,
+  "len": 0.15,
+  "at": 66.924,
+  "after": "الفهمان",
+  "measured": 0.143,
+  "start": 66.93
+ }
+]
