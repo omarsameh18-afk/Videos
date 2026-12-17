@@ -1,0 +1,13 @@
+{
+  "width": 1920, "height": 1080, "fps": 30,
+  "voice": {"source": "audio/voice.wav"},
+  "shots": [
+    {"start": 0.0, "end": 2.6, "source": "clips/01_lamp_dies.mp4", "in": 0, "note": "lamp goes out on the word قطعت"},
+    {"start": 2.6, "end": 5.0, "source": "scenes/02_kitchen.png", "push": 1.04, "note": "wide: dry tap"},
+    {"start": 5.0, "end": 7.4, "source": "scenes/02_kitchen.png", "zoom": 2.0, "focus": [0.6, 0.4], "note": "close: last drop"}
+  ],
+  "overlays": [{"image": "cards/day1.png", "start": 5.2, "end": 7.2}],
+  "music": [{"source": "music/bed.mp3", "start": 0, "end": 7.4, "gain_db": -20}],
+  "music_drops": [],
+  "sfx": []
+}
