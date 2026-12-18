@@ -1,5 +1,5 @@
 """Final-render QA for a long-form video.
-python3 longform/tools/qa.py <video.mp4> <voice.txt> <outdir> [--every 3]
+python3 longform/tools/qa.py <video.mp4> <voice.txt> <outdir> [--every 3] [--freeze 1.0]
 Writes: contact sheet (1 frame / N s), silence + freeze report, loudness, faster-whisper transcript and word diffs vs the voice text.
 """
 import difflib, json, re, subprocess, sys
@@ -7,6 +7,7 @@ from pathlib import Path
 
 video, voice, out = sys.argv[1], sys.argv[2], Path(sys.argv[3])
 every = float(sys.argv[sys.argv.index('--every') + 1]) if '--every' in sys.argv else 3.0
+freeze_d = float(sys.argv[sys.argv.index('--freeze') + 1]) if '--freeze' in sys.argv else 1.0
 out.mkdir(parents=True, exist_ok=True)
 run = lambda c: subprocess.run(c, capture_output=True, text=True)
 dur = float(run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', video]).stdout)
@@ -34,7 +35,7 @@ S.save(out / 'contact_sheet.png'); [f.unlink() for f in frames]
 # silence (audio under -45 dBFS for 0.8 s+) and freezes (picture unchanged for 1 s+)
 s = run(['ffmpeg', '-i', video, '-af', 'silencedetect=noise=-45dB:d=0.8', '-f', 'null', '-']).stderr
 rep['silences'] = [(float(a), float(b)) for a, b in re.findall(r'silence_start: ([\d.]+)[\s\S]*?silence_end: ([\d.]+)', s)]
-s = run(['ffmpeg', '-i', video, '-vf', 'freezedetect=n=0.002:d=1.0', '-map', '0:v', '-f', 'null', '-']).stderr
+s = run(['ffmpeg', '-i', video, '-vf', f'freezedetect=n=0.002:d={freeze_d}', '-map', '0:v', '-f', 'null', '-']).stderr
 st = re.findall(r'freeze_start: ([\d.]+)', s); en = re.findall(r'freeze_end: ([\d.]+)', s)
 rep['freezes'] = [(float(a), float(en[i]) if i < len(en) else round(dur, 2)) for i, a in enumerate(st)]
 s = run(['ffmpeg', '-i', video, '-af', 'ebur128=peak=true', '-f', 'null', '-']).stderr

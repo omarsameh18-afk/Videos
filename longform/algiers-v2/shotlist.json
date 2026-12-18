@@ -1,0 +1,314 @@
+[
+ {
+  "id": "1",
+  "at": 0,
+  "end": 2.02,
+  "move": "push (low angle)",
+  "target": "four hands + four empty bags",
+  "line": "أربع شُنَط فاضْيَة…"
+ },
+ {
+  "id": "2",
+  "at": 2.02,
+  "end": 4.1,
+  "move": "truck (door frame foreground)",
+  "target": "the four walking into the vault room",
+  "line": "دخلوا بيها بَنْك في قلبِ الجزايِر."
+ },
+ {
+  "id": "3",
+  "at": 4.1,
+  "end": 5.82,
+  "move": "pull-out",
+  "target": "the same bags coming out full",
+  "line": "وخرجوا بيها مليانة:"
+ },
+ {
+  "id": "4",
+  "at": 5.82,
+  "end": 10.18,
+  "move": "crash-out, push, drift",
+  "target": "money bursting toward the lens + the counter",
+  "line": "أربعتاشر مليار سنتيم… يعني أكتر من مليون دولار."
+ },
+ {
+  "id": "5",
+  "at": 10.18,
+  "end": 12.42,
+  "move": "truck",
+  "target": "the four carrying the full bags",
+  "line": "واللي شايلين الشنط دول مش عصابة…"
+ },
+ {
+  "id": "6",
+  "at": 12.42,
+  "end": 16.58,
+  "move": "whip-pan, then truck along the line",
+  "target": "each one lit as named, right to left",
+  "line": "دول عيلة: أب، وأم، وتلات بنات، وجوزْ بنت."
+ },
+ {
+  "id": "7",
+  "at": 16.58,
+  "end": 19.46,
+  "move": "pan with the beam, pull-out",
+  "target": "the police beam passes over the six, stops far away on ؟",
+  "line": "وعملوها بحيث الشكّ يروح بعيد عنهم خالص."
+ },
+ {
+  "id": "8",
+  "at": 19.46,
+  "end": 22.66,
+  "move": "drift, rush-in, creep",
+  "target": "the father: red !",
+  "line": "بس العيلة دي غِلْطِت غلطة واحدة… اسمها:"
+ },
+ {
+  "id": "9",
+  "at": 22.66,
+  "end": 25.94,
+  "move": "pull-out, pan to الفهمان",
+  "target": "one cow, the herd, 32, الفهمان enters",
+  "line": "اتنين وتلاتين بقرة."
+ },
+ {
+  "id": "10",
+  "at": 25.94,
+  "end": 30.78,
+  "move": "pan with him, push-in",
+  "target": "الفهمان drags a chair into the night street and sits",
+  "line": "بس عشان تفهم إزاي عيلة عادية تسرق بنك… لازم تقعد الأول مع الحارس."
+ },
+ {
+  "id": "11",
+  "at": 30.78,
+  "end": 33.82,
+  "move": "slow push-in, drift",
+  "target": "the guard's warm face, tea steam",
+  "line": "لأن الحارس ده… هو اللي هيدفع التمن."
+ },
+ {
+  "id": "12",
+  "at": 33.82,
+  "end": 37.1,
+  "move": "crane down, push to the bank sign",
+  "target": "street sign (foreground) -> the bank front",
+  "line": "في شارع علي بومِنْجِل، فيه فرع لبنك التنمية المحلية."
+ },
+ {
+  "id": "13a",
+  "at": 37.1,
+  "end": 39.14,
+  "move": "push",
+  "target": "the bank door at night",
+  "line": "وكل ليلة، على باب الفرع ده،"
+ },
+ {
+  "id": "13b",
+  "at": 39.14,
+  "end": 40.98,
+  "move": "arc around the table",
+  "target": "the guard laughing with الفهمان",
+  "line": "حارس قاعد. راجل طيّب…"
+ },
+ {
+  "id": "13c",
+  "at": 40.98,
+  "end": 42.18,
+  "move": "arc back",
+  "target": "guard talking + gesture, الفهمان answers",
+  "line": "وبيحب الدَّرْدَشة."
+ },
+ {
+  "id": "14",
+  "at": 42.18,
+  "end": 44.18,
+  "move": "pull-out, pan right",
+  "target": "the friend walks in, the guard gets up, handshake",
+  "line": "وكان ليه صاحب بيِيجي يسهر معاه:"
+ },
+ {
+  "id": "15",
+  "at": 44.18,
+  "end": 47.66,
+  "move": "punch-in, push, pan",
+  "target": "the friend (label)",
+  "line": "كان عسكري زمان، ودلوقتي شغّال أمن في نفس البنك."
+ },
+ {
+  "id": "16a",
+  "at": 47.66,
+  "end": 48.6,
+  "move": "drift",
+  "target": "over the guard's shoulder: the friend, tea glasses clink",
+  "line": "وفي سهرة من السهرات،"
+ },
+ {
+  "id": "16b",
+  "at": 48.6,
+  "end": 51.18,
+  "move": "drift, push",
+  "target": "over the friend's shoulder: the guard talking",
+  "line": "الحارس قال جملة بِحُسْن نِيّة…"
+ },
+ {
+  "id": "17",
+  "at": 51.18,
+  "end": 53.39,
+  "move": "push-in",
+  "target": "two-shot (speed ramp, heartbeat starts)",
+  "line": "جملة هتغيّر كل حاجة:"
+ },
+ {
+  "id": "18",
+  "at": 53.39,
+  "end": 55.3,
+  "move": "push",
+  "target": "the guard's sentence (speech bubble)",
+  "line": "\"البنك ده جوّاه فلوس كتير.\""
+ },
+ {
+  "id": "19",
+  "at": 55.3,
+  "end": 56.46,
+  "move": "hard cut, rack focus",
+  "target": "the friend's eyes narrow, slide to the door; rack focus to the door",
+  "line": "(pause) صاحبه"
+ },
+ {
+  "id": "20",
+  "at": 56.46,
+  "end": 57.25,
+  "move": "drift to الفهمان",
+  "target": "cold eyes, the glass goes down; الفهمان turns to camera, worried",
+  "line": "ماعلّقش."
+ },
+ {
+  "id": "21a",
+  "at": 57.25,
+  "end": 58.1,
+  "move": "follow from behind",
+  "target": "he walks away down the dark street (from behind), the door closes",
+  "line": "روّح…"
+ },
+ {
+  "id": "21b",
+  "at": 58.1,
+  "end": 59.2,
+  "move": "pan from the door to the table",
+  "target": "match cut: the door closes, the dark living room",
+  "line": "وقعد مع عيلته."
+ },
+ {
+  "id": "22",
+  "at": 59.2,
+  "end": 61.88,
+  "move": "dolly around the table",
+  "target": "the family appears around the table, one by one",
+  "line": "مراته. بناته التلاتة. وجوز بنته."
+ },
+ {
+  "id": "23",
+  "at": 61.88,
+  "end": 63.1,
+  "move": "rotate above the table",
+  "target": "top-down: the pencil draws the bank and the vault",
+  "line": "وبدأوا يخطّطوا."
+ },
+ {
+  "id": "24a",
+  "at": 63.1,
+  "end": 63.86,
+  "move": "punch, drift",
+  "target": "the guard laughing with his tea",
+  "line": "(cross-cut)"
+ },
+ {
+  "id": "24b",
+  "at": 63.86,
+  "end": 64.61,
+  "move": "rotate",
+  "target": "the family planning: hands on the plan",
+  "line": "(cross-cut)"
+ },
+ {
+  "id": "24c",
+  "at": 64.61,
+  "end": 65.37,
+  "move": "drift",
+  "target": "the guard sips, smiling",
+  "line": "(cross-cut)"
+ },
+ {
+  "id": "24d",
+  "at": 65.37,
+  "end": 66.08,
+  "move": "push",
+  "target": "the family leans in over the table",
+  "line": "(cross-cut)"
+ },
+ {
+  "id": "25",
+  "at": 66.08,
+  "end": 70.4,
+  "move": "push, punch, creep",
+  "target": "the six silhouettes",
+  "line": "مش عصابة. مش محترفين. عيلة… بتخطّط تسرق بنك."
+ },
+ {
+  "id": "26",
+  "at": 70.4,
+  "end": 72.37,
+  "move": "push, thud",
+  "target": "the calendar pages tear off, stop on آخر الأسبوع",
+  "line": "واختاروا آخر الأسبوع."
+ },
+ {
+  "id": "27",
+  "at": 72.37,
+  "end": 75.49,
+  "move": "follow low, tilt up",
+  "target": "the four from behind, their shadows reach the door",
+  "line": "وفي الليلة دي… أربعة منهم وقفوا قدام البنك."
+ },
+ {
+  "id": "28",
+  "at": 75.49,
+  "end": 77.65,
+  "move": "truck along the hands",
+  "target": "four hands, four empty bags",
+  "line": "وفي إيد كل واحد شنطة فاضْيَة."
+ },
+ {
+  "id": "29",
+  "at": 77.65,
+  "end": 80.69,
+  "move": "push, pan to the glasses",
+  "target": "inside: the guard pours two glasses, smiles at the door",
+  "line": "والحارس جوّه… مستني صاحبه زي كل ليلة."
+ },
+ {
+  "id": "30a",
+  "at": 80.69,
+  "end": 82.21,
+  "move": "push",
+  "target": "the guard, smiling at the door",
+  "line": "من غير ما يعرف إن دي"
+ },
+ {
+  "id": "30b",
+  "at": 82.21,
+  "end": 83.6,
+  "move": "push",
+  "target": "the door handle turns",
+  "line": "آخر سهرة. (creak)"
+ },
+ {
+  "id": "30c",
+  "at": 83.6,
+  "end": 84.48,
+  "move": "creep",
+  "target": "the guard looks up, smiling",
+  "line": "(creak)"
+ }
+]
