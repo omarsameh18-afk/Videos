@@ -539,3 +539,15 @@ Plan (`estimate_only`): pre-test 185 + its transcript ~100 + ONE full take **615
 Account after (2026-12-18, `account_get_usage`): **58,064 / 131,000 used -> 72,936 left** (moved by exactly 907; under the 2,900 cap; far above the 16,000 reserve). No paid transcript of the full take.
 Build, render (one full render + three short picture-only segment re-renders spliced in after QA) and thumbnail: 0 credits.
 Account after the build (`account_get_usage`): **58,064 / 131,000 used (unchanged) -> 72,936 left**. **Episode 25 total: 907.** Not logged in `docs/budget.md` (BrainPump ledger), as #20–#24.
+
+### Episode 25 v2 — fix round (2026-12-18): line 2 cut, one new line after the hook
+Account before (`account_get_usage`): **58,064 / 131,000 used -> 72,936 left**. Plan: ONE short line (`estimate_only` 15), cap 150.
+
+| Item | Model / settings | Generation ID | Credits |
+|---|---|---|---|
+| New line, sent exactly: "والسَّبَب… مِش المُوبايْل بَسّ!" (`series/elfahman/videos/25-eyes-2050/voice_v2_line.sent.txt`), 2.56 s, no audio tag, same voice / model / connector defaults as the #25 take | eleven_v4, Fodoly | 7y9sfd0QQ31CFkgaAyPg | 15 |
+| FREE forced alignment (Scribe wired to the voice node): والسبب… / مش / الموبايل / بس! all matched | eleven_scribe_v1 | ODa5Rw36sQ22SQqV5zRY | 0 |
+| Line 2 removed from the existing voice (cut on the measured silences), no other audio regenerated | – | – | 0 |
+| **Fix round total** | | | **15** |
+
+Account after (`account_get_usage`): **58,079 / 131,000 used -> 72,921 left** (moved by exactly 15). **Episode 25 total: 922.**

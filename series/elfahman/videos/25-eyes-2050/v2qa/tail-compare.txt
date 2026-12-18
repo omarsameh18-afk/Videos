@@ -1,0 +1,14 @@
+v1  8.50s vs v2  7.27s: board diff 1.73, full frame 1.94
+v1 12.00s vs v2 10.77s: board diff 0.90, full frame 2.00
+v1 16.00s vs v2 14.77s: board diff 0.86, full frame 1.56
+v1 20.00s vs v2 18.77s: board diff 0.48, full frame 0.62
+v1 24.00s vs v2 22.77s: board diff 11.06, full frame 6.04
+v1 27.00s vs v2 25.77s: board diff 0.54, full frame 1.55
+v1 31.50s vs v2 30.27s: board diff 2.11, full frame 2.29
+v1 35.00s vs v2 33.77s: board diff 0.87, full frame 1.19
+v1 40.00s vs v2 38.77s: board diff 1.12, full frame 1.73
+v1 45.00s vs v2 43.77s: board diff 1.66, full frame 2.97
+v1 50.00s vs v2 48.77s: board diff 0.79, full frame 1.19
+v1 55.00s vs v2 53.77s: board diff 0.83, full frame 3.20
+v1 58.00s vs v2 56.77s: board diff 3.25, full frame 3.35
+v1 61.50s vs v2 60.27s: board diff 0.71, full frame 1.65

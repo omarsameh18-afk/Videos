@@ -63,3 +63,18 @@ bottom centre. QA copies: `qa25-thumb-180x320.png`, `qa25-thumb-4x5.png`, `qa25-
 ## Credits
 Pre-test 185 + its transcript 107 + full take 615 + forced alignment 0 = **907** (cap 2,900). Pictures 0. Build/render/thumbnail: 0.
 Account 57,157 -> **58,064 used** (of 131,000) -> 72,936 left; unchanged after the build.
+
+## v2 fix round (2026-12-18): `elfahman-25-eyes-2050-v2.mp4`
+- 1080x1920, 60 fps (3,721 frames), yuv420p (tv), AAC, **62.02 s**, **−14.0 LUFS**, peak −1.3 dBFS. Composition `Elfahman25EyesV2` (`code/EyesV2.tsx`, `code/Boards25v2.tsx`).
+- Line 2 removed (voice, captions, two-friends board, its glasses pop). New line "والسبب… مش الموبايل بس!" = ONE eleven_v4 take (15 credits), free
+  alignment matched والسبب / مش / الموبايل / بس. Joins (`tools_v2_audio.py`): cut on the measured silences, 10–15 ms fades only; gain −2.3 dB to the
+  hook's RMS; inner "…" 0.32 s. **Hook -> new line gap 0.40 s; new line -> line 3 gap 0.40 s.** Final mix: new line −16.6 dB vs hook −17.2 dB (+0.6 dB).
+- Longest gap 0.44 s (line 12, unchanged from v1); mystery pause 0.80 s. Everything from line 3 on = v1 shifted by −1.233 s.
+- Hook card: stays until the new line + 0.3 s (6.00 s), out by 6.20 s. Line 4 pops exactly on "والسبب" (3.42 s); lines 1–3 shrink evenly 95 -> 80 px
+  and move up. **Line 4 is 64 px, not ≥ 80**: it is 1,226 px wide at 100 px, so on one line inside the 800 px box (x 110–910) 64 px is the maximum.
+  Measured ink (`hookbox_v2.txt`): x 114–903, y 620–996; nothing in the right 15%. `v2qa/hook4-phone.png` (360x640 + Shorts UI mock): all 4 lines readable, uncovered.
+- Board during the new line: the frame-0 faces; on "الموبايل" a small plain phone + yellow "؟" beside the calendar (no ✗).
+- `v2qa/frame0-v1-vs-v2.png`: frame 0 pixel-identical to v1 (mean diff 0.0). `v2qa/contact-0-12s.png`: no chairs board, no line-2 caption.
+- `v2qa/tail-compare.txt`: v1 at t vs v2 at t − 1.233 s, board diff 0.5–3.3 (idle motion / the 0.02-frame sub-frame offset), 11 at 24.0 s (mid-twist: fast
+  falling ✗ + shake, a few ms of offset). Same drawings and audio.
+- Loop: last 0.4 s = frame-0 board + 3-line hook card (`v2qa/loop-last-first.png`, mean diff 8.7 = ending pose + gold caption, as v1).
