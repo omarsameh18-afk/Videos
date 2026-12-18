@@ -512,3 +512,28 @@ Plan (`estimate_only`): HAND A 337 + HAND B edit ~337 + pre-test ~150 + its tran
 Account after (2026-12-16, `account_get_usage`): **49,554 / 131,000 used -> 81,446 left** (moved by exactly 1,346; under the 3,300 cap; far above the 16,000 reserve). No paid transcript of the full take. Not logged in `docs/budget.md` (BrainPump ledger), as #20–#23.
 Build, render (one render + a 2.5 s picture-only segment re-render spliced in after QA: the board was empty for ~0.2 s at 43.5 s) and thumbnail: 0 credits.
 Account after the build (`account_get_usage`): **49,554 / 131,000 used (unchanged) -> 81,446 left**. **Episode 24 total: 1,346.**
+
+
+## Episode 25 — نص الناس هيلبسوا نضارة سنة ٢٠٥٠ (2026-12-18)
+
+Reused files located BEFORE any generation (branch `claude/dazzling-volta-eugux1` reset onto the #24 branch `claude/quirky-shannon-paj4h8`; the default branch has no elfahman files):
+1. Character library + study/desk set: `public/elfahman/lib/*.png` + `character.json` (`src/elfahman/lib/Character.tsx`), set `public/elfahman/lib/set_bg.jpg` / `set_fg.png` (`src/elfahman/lib/Set.tsx`).
+2. Video #24 render script/config: `series/elfahman/videos/24-hitchhiker-thumb/code/Hitch.tsx` (HOOK CARD `HookCard`, layout block, camera), `Boards24.tsx` (x-ray = `Hand` xray/`Bones`), `Root24.tsx`, `index.ts`, `stills24.mjs`, `layoutcheck24.mjs`, `hookbox24.mjs`, `wordwidths24.mjs`, `thumb24.mjs`; per-line loudness fix `tools_lines24.py`.
+3. حمادة: the ONE code drawing `Hamada` in `src/elfahman/Boards17.tsx` (expressions = `Face` states), used unchanged in #17–#24. No raster picture of him exists.
+4. Side characters: `Portrait` (#24 `Boards24.tsx`, beats 10–11) and the full-body child `Kid` of #08 (`src/elfahman/videos/Screens.tsx`: phone / run / ball arms) -> حمادة's son = that `Kid`, green T-shirt.
+5. Caption font Cairo Black (`src/elfahman/lib/cairoFont.ts`); #24 final voice settings: eleven_v4, voice XFkxnO6GgzVSxqEN2NVq, generations_count 1, connector defaults, audio tags inline in the text. NO whisper tag.
+6. This file.
+
+Account before (2026-12-18, `account_get_usage`, before any generation): **57,157 / 131,000 used -> 73,843 left** (Omar's Dec 16 reading 82,792 left before #24; #24 used 1,346 -> 81,446; the other channel used 7,603 since).
+Plan (`estimate_only`): pre-test 185 + its transcript ~100 + ONE full take **615** ≈ 900; hard cap 2,900. Flow "Elfahman 25 eyes 2050" (`Fan1GttjKiiYZGJoQ4HH`).
+
+| Item | Model / settings | Generation ID | Credits |
+|---|---|---|---|
+| Pre-test 1: lines 1 + 7 + 10 + 13, sent exactly (`series/elfahman/videos/25-eyes-2050/pretest1.sent.txt`), 19.4 s | eleven_v4, Fodoly | yoG8044yQBfF0bH4dVoN | 185 |
+| Pre-test check: independent Scribe transcript (plain audio file): "سنة 2050 نص الناس هيبقوا لابسين نضارة. في كوريا تقريبًا كل الشباب اللي عندهم 19 سنة في العاصمة نظرهم ضعيف. عين الطفل لسه بتكبر، ومن غير نور النهار كفاية بتطول لقدام زي البيضة، والصورة ما بتقعش في مكانها. وإنت بتقعد في نور الشمس كام ساعة في اليوم؟ اكتبهالي." -> every checked word right, no 2nd pre-test | eleven_scribe_v1 | UgsfIvL1efD5nP4vJMtD | 107 |
+| Voice: ONE full take of the VOICE TEXT, sent exactly as written (`series/elfahman/videos/25-eyes-2050/voice.sent.txt`, tashkeel untouched, tags inline as #24, no whisper tag). **63.20 s raw** | eleven_v4, Fodoly | 88WODlj5CMymhNBHHViO | 615 |
+| Word timing / pronunciation check: FREE forced alignment (Scribe wired to the voice node): all 159 script words + 5 tag tokens matched | eleven_scribe_v1 | B2WnIb28KaGKfPK56oXh | 0 |
+| Pictures: none (حمادة = #17 code drawing, son = #08 `Kid`, everything else drawn in code). SFX synthesized | – | – | 0 |
+| **Episode 25 total** | | | **907** |
+
+Account after (2026-12-18, `account_get_usage`): **58,064 / 131,000 used -> 72,936 left** (moved by exactly 907; under the 2,900 cap; far above the 16,000 reserve). No paid transcript of the full take.
