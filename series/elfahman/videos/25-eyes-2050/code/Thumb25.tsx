@@ -16,19 +16,20 @@ const Line: React.FC<{y: number; size: number; color: string; children: string}>
     style={{filter: 'drop-shadow(0 12px 10px rgba(0,0,0,0.55))'}}>{children}</text>
 );
 const CS = 0.6; // الفهمان bigger than in the video (0.42)
-const POS = Array.from({length: 6}, (_, i) => ({x: 200 + (i % 3) * 270, y: i < 3 ? 760 : 1050}));
+const POS = Array.from({length: 6}, (_, i) => ({x: 210 + (i % 3) * 250, y: i < 3 ? 730 : 1040}));
 export const Thumb25: React.FC = () => (
   <AbsoluteFill style={{background: 'radial-gradient(ellipse 85% 60% at 50% 52%, #3A3F4A 0%, #1C1F26 55%, #0A0B0E 100%)'}}>
     <Fonts />
     <svg width={W} height={H} style={{position: 'absolute', inset: 0, filter: 'drop-shadow(0 0 18px rgba(255,214,150,0.55))'}}>
-      {POS.map((p, i) => <FaceIco key={i} x={p.x} y={p.y} r={100} lk={CROWD[i]} t={0} seed={i} gdt={(i < 3 ? i % 2 === 0 : i % 2 === 0) ? 5 : undefined} />)}
+      {POS.map((p, i) => <FaceIco key={i} x={p.x} y={p.y} r={86} lk={CROWD[i]} t={0} seed={i} gdt={(i < 3 ? i % 2 === 0 : i % 2 === 0) ? 5 : undefined} />)}
     </svg>
     <div style={{position: 'absolute', inset: 0, filter: 'drop-shadow(0 0 16px rgba(255,190,120,0.6))'}}>
       <Character pose="shocked" mouth={0} blink={false} x={540 - (1351 * CS) / 2} y={1235} scale={CS} t={0} />
     </div>
     <svg width={W} height={H} style={{position: 'absolute', inset: 0}}>
-      <Line y={372} size={110} color="#fff">نص الناس</Line>
-      <Line y={530} size={150} color={RED}>هيلبسوا نضارة!</Line>
+      {/* sizes from the measured widths (eyes.wordw.json): line 2 = 719 px at 100 px -> 115 px fills x ~40..880 (nothing in the right 15%); line 1 = 115 / 1.6 */}
+      <Line y={370} size={72} color="#fff">نص الناس</Line>
+      <Line y={500} size={115} color={RED}>هيلبسوا نضارة!</Line>
     </svg>
   </AbsoluteFill>
 );

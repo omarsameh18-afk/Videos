@@ -537,3 +537,5 @@ Plan (`estimate_only`): pre-test 185 + its transcript ~100 + ONE full take **615
 | **Episode 25 total** | | | **907** |
 
 Account after (2026-12-18, `account_get_usage`): **58,064 / 131,000 used -> 72,936 left** (moved by exactly 907; under the 2,900 cap; far above the 16,000 reserve). No paid transcript of the full take.
+Build, render (one full render + three short picture-only segment re-renders spliced in after QA) and thumbnail: 0 credits.
+Account after the build (`account_get_usage`): **58,064 / 131,000 used (unchanged) -> 72,936 left**. **Episode 25 total: 907.** Not logged in `docs/budget.md` (BrainPump ledger), as #20–#24.

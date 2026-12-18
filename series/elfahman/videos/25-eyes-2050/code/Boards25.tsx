@@ -467,7 +467,7 @@ const MEN_POS = Array.from({length: 10}, (_, i) => ({x: 150 + (i % 5) * 195, y: 
 const MEN_ORDER = [2, 7, 0, 5, 9, 3, 1, 8, 4]; // glasses order; man 6 keeps his eyes
 const B6: React.FC<BoardProps> = ({t, b0}) => {
   const eMen = wi(72) - b0, eGl = wi(76) - b0;
-  const m = popIn(t);
+  const m = popIn(t + 0.1); // the map is already ~85% in on the board's first frame (never an empty board)
   return (
     <Scene bg={PAPER}>
       <KoreaMap x={430} y={262} s={m * 1.02} t={t} />
@@ -487,8 +487,8 @@ export const B7: React.FC<BoardProps & {tq?: number}> = ({t, b0, tq = t}) => {
   const eQ = wi(81) - b0;
   return (
     <Scene bg={PAPER}>
-      {SMALL_POS(true).map((p, i) => <FaceIco key={`c${i}`} x={p.x} y={p.y} r={44} lk={CROWD[i]} t={0} seed={i} s={popIn(t - i * 0.04)} gdt={i % 2 === 0 ? 5 : undefined} />)}
-      {SMALL_POS(false).map((p, i) => <FaceIco key={`k${i}`} x={p.x} y={p.y} r={44} lk={KOREA[i]} t={0} seed={i + 20} s={popIn(t - 0.1 - i * 0.04)} gdt={5} mood="neutral" />)}
+      {SMALL_POS(true).map((p, i) => <FaceIco key={`c${i}`} x={p.x} y={p.y} r={44} lk={CROWD[i]} t={0} seed={i} s={popIn(t + 0.1 - i * 0.04)} gdt={i % 2 === 0 ? 5 : undefined} />)}
+      {SMALL_POS(false).map((p, i) => <FaceIco key={`k${i}`} x={p.x} y={p.y} r={44} lk={KOREA[i]} t={0} seed={i + 20} s={popIn(t + 0.06 - i * 0.04)} gdt={5} mood="neutral" />)}
       <g transform={`translate(540 560) scale(${popIn(t - eQ) * (1 + 0.08 * Math.sin(tq * 7))})`}><BigQ x={0} y={0} s={1} size={380} /></g>
     </Scene>
   );
@@ -704,7 +704,7 @@ const B12: React.FC<BoardProps> = ({t, b0, d}) => {
   const label = popIn(t) * (1 - seg(t, d - 0.3, d - 0.08));
   return (
     <Scene bg={PAPER}>
-      <g transform={`translate(520 560) scale(${popIn(t - 0.1, 0.32)})`}>
+      <g transform={`translate(520 560) scale(${popIn(t + 0.1, 0.32)})`}>
         <path d="M -340 -300 Q -360 -300 -360 -280 L -360 240 Q -360 260 -340 260 L -80 260 L -150 360 L 20 260 L 340 260 Q 360 260 360 240 L 360 -280 Q 360 -300 340 -300 Z" fill="#fff" stroke={INK} strokeWidth={10} strokeLinejoin="round" />
         <Sun x={-200} y={-150} r={58} t={t} s={1 + 0.15 * wobble(t - eSun, 3, 6)} />
         <BigQ x={60} y={-10} s={popIn(t - eQ)} size={380} />
