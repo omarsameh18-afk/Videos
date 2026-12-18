@@ -1,0 +1,242 @@
+[
+ {
+  "n": 1,
+  "at": 0,
+  "end": 1.28,
+  "move": "hold",
+  "target": "central Algiers at night",
+  "line": "أبريل سنةْ ألفين."
+ },
+ {
+  "n": 2,
+  "at": 1.28,
+  "end": 3.16,
+  "move": "push",
+  "target": "red pin on the bank",
+  "line": "في قلبِ الجزايِر العاصمة."
+ },
+ {
+  "n": 3,
+  "at": 3.16,
+  "end": 4.24,
+  "move": "pull",
+  "target": "the six family silhouettes",
+  "line": "عيلة كاملة:"
+ },
+ {
+  "n": 4,
+  "at": 4.24,
+  "end": 7.48,
+  "move": "pan",
+  "target": "each member as named (right to left)",
+  "line": "أب، وأم، وتلات بنات، وجوزْ بنت."
+ },
+ {
+  "n": 5,
+  "at": 7.48,
+  "end": 8.56,
+  "move": "punch",
+  "target": "the vault door",
+  "line": "سَرَقوا بَنْك…"
+ },
+ {
+  "n": 6,
+  "at": 8.56,
+  "end": 11.44,
+  "move": "push",
+  "target": "four empty bags",
+  "line": "أربعة منهم دخلوا ومعاهم أربع شُنَط فاضية،"
+ },
+ {
+  "n": 7,
+  "at": 11.44,
+  "end": 14.2,
+  "move": "pull",
+  "target": "the bags full + the counter",
+  "line": "وخرجوا بأربعتاشر مليار سنتيم."
+ },
+ {
+  "n": 8,
+  "at": 14.2,
+  "end": 15.44,
+  "move": "pan",
+  "target": "the police officer",
+  "line": "والبوليس كان متأكد"
+ },
+ {
+  "n": 9,
+  "at": 15.44,
+  "end": 17.4,
+  "move": "punch",
+  "target": "the blurred \"?\" suspect",
+  "line": "إن الحرامي حدّ تاني خالص."
+ },
+ {
+  "n": 10,
+  "at": 17.4,
+  "end": 19.84,
+  "move": "crash",
+  "target": "the family (reversal)",
+  "line": "بس العيلة دي غِلْطِت غلطة واحدة…"
+ },
+ {
+  "n": 11,
+  "at": 19.84,
+  "end": 20.64,
+  "move": "hold",
+  "target": "one cow",
+  "line": "اسمها:"
+ },
+ {
+  "n": 12,
+  "at": 20.64,
+  "end": 23.42,
+  "move": "pull",
+  "target": "the herd + 32",
+  "line": "اتنين وتلاتين بقرة."
+ },
+ {
+  "n": 13,
+  "at": 23.42,
+  "end": 24.7,
+  "move": "push",
+  "target": "the street sign",
+  "line": "في شارع علي بومِنْجِل،"
+ },
+ {
+  "n": 14,
+  "at": 24.7,
+  "end": 26.78,
+  "move": "pan",
+  "target": "the bank front",
+  "line": "فيه فرع لبنك التنمية المحلية."
+ },
+ {
+  "n": 15,
+  "at": 26.78,
+  "end": 28.78,
+  "move": "push",
+  "target": "the night guard",
+  "line": "الفرع ده عليه حارس بالليل."
+ },
+ {
+  "n": 16,
+  "at": 28.78,
+  "end": 31.02,
+  "move": "punch",
+  "target": "the guard's friendly face + tea",
+  "line": "راجل طيّب… وبيحب الدَّرْدَشة."
+ },
+ {
+  "n": 17,
+  "at": 31.02,
+  "end": 32.98,
+  "move": "pull",
+  "target": "the friend arriving",
+  "line": "وكان ليه صاحب بيِيجي يسهر معاه:"
+ },
+ {
+  "n": 18,
+  "at": 32.98,
+  "end": 35.82,
+  "move": "punch",
+  "target": "the friend + his label",
+  "line": "دَرَكي سابِق، وشغّال أمن في نفس البنك."
+ },
+ {
+  "n": 19,
+  "at": 35.82,
+  "end": 39.42,
+  "move": "tilt",
+  "target": "from the night sky down to the two men",
+  "line": "وفي سهرة من السهرات، الحارس قال جملة بِحُسْن نيّة…"
+ },
+ {
+  "n": 20,
+  "at": 39.42,
+  "end": 42.06,
+  "move": "push",
+  "target": "the guard",
+  "line": "جملة هتغيّر كل حاجة:"
+ },
+ {
+  "n": 21,
+  "at": 42.06,
+  "end": 44.49,
+  "move": "hold",
+  "target": "the guard's sentence (speech bubble)",
+  "line": "\"البنك ده جوّاه فلوس كتير.\""
+ },
+ {
+  "n": 22,
+  "at": 44.49,
+  "end": 45.89,
+  "move": "punch",
+  "target": "the friend's eyes",
+  "line": "الدركي ماعلّقش."
+ },
+ {
+  "n": 23,
+  "at": 45.89,
+  "end": 47.69,
+  "move": "pan",
+  "target": "the friend walking home",
+  "line": "روّح… وقعد مع عيلته."
+ },
+ {
+  "n": 24,
+  "at": 47.69,
+  "end": 50.41,
+  "move": "hold",
+  "target": "wife, 3 daughters, son-in-law appearing",
+  "line": "مراته. بناته التلاتة. وجوز بنته."
+ },
+ {
+  "n": 25,
+  "at": 50.41,
+  "end": 51.69,
+  "move": "punch",
+  "target": "the pencil sketch of the bank wall",
+  "line": "وبدأوا يخطّطوا."
+ },
+ {
+  "n": 26,
+  "at": 51.69,
+  "end": 53.69,
+  "move": "pull",
+  "target": "the family around the table",
+  "line": "مش عصابة. مش محترفين."
+ },
+ {
+  "n": 27,
+  "at": 53.69,
+  "end": 56.13,
+  "move": "push",
+  "target": "the family",
+  "line": "عيلة… بتخطّط تسرق بنك."
+ },
+ {
+  "n": 28,
+  "at": 56.13,
+  "end": 57.93,
+  "move": "punch",
+  "target": "the calendar flipping to the weekend",
+  "line": "واختاروا آخر الأسبوع."
+ },
+ {
+  "n": 29,
+  "at": 57.93,
+  "end": 62.28,
+  "move": "pan",
+  "target": "four figures from behind with empty bags",
+  "line": "وفي الليلة دي… أربعة منهم جُم، ومعاهم أربع شنط فاضية."
+ },
+ {
+  "n": 30,
+  "at": 62.28,
+  "end": 71.8,
+  "move": "push",
+  "target": "the guard waiting by the door",
+  "line": "والحارس كان مستني صاحبه زي كل ليلة… من غير ما يعرف إن الليلة دي مختلفة."
+ }
+]

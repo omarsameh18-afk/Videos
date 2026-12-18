@@ -1,0 +1,14 @@
+{
+  "lead": 0.0,
+  "pauses": [
+    {"at": 22.50, "add": 0.9, "why": "chapter turn after the sting"},
+    {"at": 40.80, "add": 0.35, "why": "breath before the guard's sentence"},
+    {"at": 60.64, "add": 0.35, "why": "breath before the last line"}
+  ],
+  "tail": 4.2,
+  "sting_at": 20.68,
+  "chapter_at": 22.56,
+  "build_at": 56.72,
+  "end_card_at": 66.1,
+  "music_db": -19
+}
