@@ -1,0 +1,1 @@
+longest board-still stretch: 0.8 s (25.8-26.6 s)

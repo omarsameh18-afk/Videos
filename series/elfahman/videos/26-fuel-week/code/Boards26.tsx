@@ -53,7 +53,7 @@ export const MiniCar: React.FC<{x: number; y: number; s?: number; c: string; t?:
 };
 // the generic gas pump (no brand): base on the ground at (x, y); display shows "٠٠٠" (blinking), nozzle hanging on its hose
 export const Pump: React.FC<{x: number; y: number; s?: number; t: number; disp?: number; blink?: boolean; grey?: number; dark?: boolean}> = ({x, y, s = 1, t, disp = 1, blink = true, grey = 0, dark = false}) => {
-  const on = blink ? 0.55 + 0.45 * Math.cos(2 * Math.PI * 1.6 * t) : 1;
+  const on = blink ? 0.55 + 0.45 * Math.sin(2 * Math.PI * 1.6 * t) : 1; // sine: changes fastest at frame 0 (frame 1 already blinking), continuous into the loop
   const body = grey > 0.5 ? '#C9CCD2' : '#F4F1E8';
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
