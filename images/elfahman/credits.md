@@ -551,3 +551,29 @@ Account before (`account_get_usage`): **58,064 / 131,000 used -> 72,936 left**. 
 | **Fix round total** | | | **15** |
 
 Account after (`account_get_usage`): **58,079 / 131,000 used -> 72,921 left** (moved by exactly 15). **Episode 25 total: 922.**
+
+
+## Episode 26 — لو البنزين خلص من الدنيا أسبوع (2026-12-20)
+
+Reused files located BEFORE any generation (branch `claude/zen-cori-687cm8` fast-forwarded onto the #25 branch `claude/dazzling-volta-eugux1`; the default branch has no elfahman files):
+1. Character library + study/desk set: `public/elfahman/lib/*.png` + `character.json` (`src/elfahman/lib/Character.tsx`), set `set_bg.jpg` / `set_fg.png` (`src/elfahman/lib/Set.tsx`).
+2. Video #24 render script/config: `series/elfahman/videos/24-hitchhiker-thumb/code/Hitch.tsx` (HOOK CARD, layout block, camera; copied unchanged by #25 `Eyes.tsx`, which #26 `Fuel.tsx` copies); per-line loudness fix `tools_lines24.py` -> `tools_lines26.py`.
+3. #17 blackout week `src/elfahman/videos/Blackout.tsx` + `src/elfahman/Boards17.tsx` (DAY COUNTER = `DayPill`), #18 water week `src/elfahman/videos/Water.tsx` + `src/elfahman/Boards18.tsx`.
+4. حمادة: the ONE code drawing `Hamada` in `src/elfahman/Boards17.tsx` (expressions = `Face` states), used unchanged in #17–#25. No raster picture of him exists.
+5. Caption font Cairo Black (`src/elfahman/lib/cairoFont.ts`); #24/#25 final voice settings: eleven_v4, voice XFkxnO6GgzVSxqEN2NVq, generations_count 1, connector defaults, audio tags inline in the text. NO whisper tag.
+6. This file.
+
+Account before (2026-12-20, `account_get_usage`, before any generation): **68,046 / 131,000 used -> 62,954 left** (#25 ended at 58,079; the other channel used 9,967 since).
+Plan (`estimate_only`): pre-test 166 + its transcript ~95 + ONE full take **646** ≈ 907; hard cap 2,800. Flow "Elfahman 26 fuel week" (`miqIyviQ6c0nm5w14fVk`).
+
+| Item | Model / settings | Generation ID | Credits |
+|---|---|---|---|
+| Pre-test 1: lines 1 + 3 + 12 + 14, sent exactly (`series/elfahman/videos/26-fuel-week/pretest1.sent.txt`), 17.0 s | eleven_v4, Fodoly | 2GVgfG5rg3EKUUGzDo79 | 166 |
+| Pre-test check: independent Scribe transcript (plain audio file): "لو البنزين خلص من الدنيا كلها أسبوع هيحصل إيه؟ وقف ساعتين ولما وصل العامل قال له خلص يا باشا. بسبب Hackers أكبر ماسورة بنزين عندهم وقفت خمس أيام بس. والناس اتخضت لدرجة إن الحكومة طلعت تقول لهم ما تحطوش بنزين في أكياس بلاستيك." -> every checked word right (هاكرز heard as the English "hackers"), no 2nd pre-test | eleven_scribe_v1 | MTnri8FZUWRcSS7DpfKp | 94 |
+| Voice: ONE full take of the VOICE TEXT, sent exactly as written (`series/elfahman/videos/26-fuel-week/voice.sent.txt`, tashkeel untouched, tags [surprised] [laughs] [curious] [excited] inline as #24/#25, no whisper tag). **68.88 s raw** | eleven_v4, Fodoly | 287LjgxsBUaput16EQGe | 646 |
+| Word timing / pronunciation check: FREE forced alignment (Scribe wired to the voice node): all 161 script words + 4 tag tokens matched | eleven_scribe_v1 | L6b3kNKx25K2CX1UTwxs | 0 |
+| Pictures: none (حمادة = #17 code drawing, worker = #17 `Person`, everything else drawn in code). SFX synthesized (`series/elfahman/tools/fuel_sfx.py`) | – | – | 0 |
+| **Episode 26 total** | | | **906** |
+
+Account after (2026-12-20, `account_get_usage`): **68,952 / 131,000 used -> 62,048 left** (moved by exactly 906; under the 2,800 cap; far above the 16,000 reserve). No paid transcript of the full take.
+Build, render and thumbnail: 0 credits. Not logged in `docs/budget.md` (BrainPump ledger), as #20–#25.
