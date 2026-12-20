@@ -578,3 +578,15 @@ Plan (`estimate_only`): pre-test 166 + its transcript ~95 + ONE full take **646*
 Account after (2026-12-20, `account_get_usage`): **68,952 / 131,000 used -> 62,048 left** (moved by exactly 906; under the 2,800 cap; far above the 16,000 reserve). No paid transcript of the full take.
 Build, render and thumbnail: 0 credits. Not logged in `docs/budget.md` (BrainPump ledger), as #20–#25.
 Account after the build (`account_get_usage`): **68,952 / 131,000 used (unchanged) -> 62,048 left**. **Episode 26 total: 906.**
+
+### Episode 26 v2 — fix round (2026-12-20): lines 7, 8, 9 replaced (المولد / ودانه / عطشانة)
+Account before (`account_get_usage`): **68,952 / 131,000 used -> 62,048 left**. Plan: ONE generation of the 3 new lines (`estimate_only` 143), cap 700.
+
+| Item | Model / settings | Generation ID | Credits |
+|---|---|---|---|
+| New lines 7–9 together, sent exactly (`series/elfahman/videos/26-fuel-week/voice_v2_lines.sent.txt`, tashkeel untouched, [laughs] inline as the v1 take), 15.36 s; same voice / model / connector defaults (the connector has no previous_text / next_text option, so no context was passed) | eleven_v4, Fodoly | WGy1y8S6NDHcnDvcbWDp | 143 |
+| FREE forced alignment (returned with the generation): all 35 words + the [laughs] token matched — جبل, واقفة, الموتور ×2, قرب, يفصل, رجليه, بتخبط, دقنه | eleven_v4 alignment | WGy1y8S6NDHcnDvcbWDp | 0 |
+| Old lines 7–9 cut from the v1 voice on the measured silences; no other audio regenerated | – | – | 0 |
+| **Fix round total** | | | **143** |
+
+Account after (`account_get_usage`): **69,095 / 131,000 used -> 61,905 left** (moved by exactly 143; no 2nd generation). **Episode 26 total: 1,049.**

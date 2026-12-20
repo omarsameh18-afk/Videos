@@ -83,3 +83,10 @@ b = np.zeros(int(0.7 * SR)); place(b, tone(1318, 0.5, 8) * 0.6, 0); place(b, ton
 # 16 fuel-light ding (soft low two-tone)
 b = np.zeros(int(0.8 * SR)); place(b, tone(988, 0.6, 7), 0); place(b, tone(740, 0.6, 7) * 0.8, 0.14); save('fueldin', b, 0.5)
 print('ok', sorted(os.listdir(OUT)))
+# ---- v2 fix round (appended; the files above are unchanged): 7 a truck engine that coughs twice and dies, 9 a tiny comic "tok" (knee on chin)
+b = np.zeros(int(1.6 * SR))
+for k, at in enumerate([0, 0.34]):
+    tt = T(0.26); place(b, bp(noise(0.26) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 14 * tt))) + np.sin(2 * np.pi * 52 * tt), 40, 700) * np.exp(-tt * 9) * (1 - 0.3 * k), at)
+tt = T(0.9); place(b, bp(np.sin(2 * np.pi * np.cumsum(55 - 35 * tt / 0.9) / SR) + 0.3 * noise(0.9), 30, 400) * (1 - tt / 0.9) ** 2 * 0.7, 0.66)
+save('cough', b, 0.55)
+tt = T(0.12); save('tok', (np.sin(2 * np.pi * 820 * tt) + 0.6 * np.sin(2 * np.pi * 1640 * tt)) * np.exp(-tt * 55) + bp(noise(0.12), 1500, 5000) * np.exp(-tt * 300) * 0.3, 0.5)
