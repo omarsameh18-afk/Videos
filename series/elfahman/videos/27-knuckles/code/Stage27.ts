@@ -179,7 +179,7 @@ export const buildStage = (url: string, rest = false) => async (): Promise<Stage
         : t < 60 ? [[0, 0.01, OPEN], [w(61) - 0.1, w(61) + 0.2, [0.7, 0.05, 0.8, 0.95, 1.02]], [w(66) - 0.1, w(66) + 0.5, OPEN]] : []);
       cu = breathe(cu, t, 0, t > 60 ? 0 : seg(t, 0.4, 1.2));
       // 1 the hook: the index bends and straightens under tension, cracks on the "…", wiggles once relaxed on "مش عضمك"
-      if (t < 3 || t > 60) cu[1] = 0.06 + (0.22 + 0.2 * Math.sin(2 * Math.PI * 2.05 * hw - 0.8)) * (t > 60 ? 1 : hk) + (t < 3 ? 0.2 * Math.max(0, Math.sin(clamp((t - w(5)) / 0.42) * 2 * Math.PI)) : 0);
+      if (t < 3 || t > 60) cu[1] = 0.06 + (0.22 + 0.2 * Math.sin(2 * Math.PI * 2.05 * hw - 1.2)) * (t > 60 ? 1 : hk) + (t < 3 ? 0.2 * Math.max(0, Math.sin(clamp((t - w(5)) / 0.42) * 2 * Math.PI)) : 0);
       if (on(t, 9.05, 10.3)) cu[1] += 0.22 * Math.sin(clamp((t - 9.12) / 1.1) * 2 * Math.PI) ** 2; // looking for it: the empty joint bends twice
       if (on(t, w(34), w(39))) for (let i = 1; i < 5; i++) cu[i] += 0.16 * Math.max(0, Math.sin((t - w(34)) * 6 - i * 0.7)) * (1 - E(t, w(38) + 0.4, w(39))); // wave behind him
       pull = t < 3 ? 0.22 * tension(t, 0.55, T.hook) + crack(t, T.hook, 0.3, 0.35) : 0;
@@ -230,7 +230,7 @@ export const buildStage = (url: string, rest = false) => async (): Promise<Stage
         const bump = 0.08 * Math.abs(Math.sin(clamp((t - w(120)) / 0.7) * 2 * Math.PI)) * (1 - seg(t, w(120), w(120) + 0.75)) * (t >= w(120) ? 1 : 0), spreadK = E(t, w(120), w(120) + 0.15) * (1 - E(t, w(121) + 0.25, w(122)));
         // left hand
         if (cupT) {
-          const gx = track(t, [-4.6], [[w(135) - 0.12, w(136) + 0.12, [0]], [w(142) - 0.05, w(142) + 0.6, [-0.46]], [w(147) - 0.04, w(147) + 0.55, [-4.6]]])[0];
+          const gx = track(t, [-4.6], [[w(135) - 0.12, w(136) + 0.12, [0]], [w(142) - 0.05, w(142) + 0.6, [-0.46]], [w(147) - 0.26, w(147) + 0.26, [-4.6]]])[0];
           trophy.position.set(gx, 0.07 * Math.max(0, hit(t, w(136) + 0.12, 2.2, 3)) + 0.05 * Math.abs(Math.sin((t - w(137)) * 5.2)) * E(t, w(137), w(137) + 0.2) * (1 - E(t, w(141), w(142))) + 0.012 * life(t, 20), 0); trophy.rotation.z = 0.03 * hit(t, w(136) + 0.1, 2.5, 4) - 0.03 * hit(t, w(146), 3, 3); cup.visible = true;
           L.pose({curl: [0.6, 0.66, 0.66, 0.66, 0.68], t}); nailsOn(L, 0); L.group.visible = true; L.group.scale.setScalar(0.9); L.group.position.set(-0.35, 0.1, 0); L.group.rotation.set(0, Math.PI, -Math.PI / 2, 'ZYX');
         } else {
@@ -283,9 +283,9 @@ export const buildStage = (url: string, rest = false) => async (): Promise<Stage
     // ---- phone first: its hand has a crack of its own
     const ph0 = w(147) - 0.02, phOn = on(t, ph0, w(154) + 0.35); phone.visible = phOn;
     if (phOn) {
-      const p = track(t, [2.6, -0.3, 0, 2.0, 0.15], [[ph0, ph0 + 0.55, [0.05, -0.36, 0, -0.22, -0.03]], [w(154) - 0.42, w(154) + 0.3, [-3.6, -0.6, 0, -1.8, 0.3]]]);
+      const p = track(t, [2.6, -0.3, 0, 1.3, 0.15], [[ph0, ph0 + 0.55, [0.05, -0.36, 0, -0.22, -0.03]], [w(154) - 0.42, w(154) + 0.3, [-3.6, -0.6, 0, -1.8, 0.3]]]);
       phone.position.set(p[0] + 0.03 * hit(t, T.phone, 9, 7), p[1] + 0.05 * hit(t, w(149), 3, 5) + 0.015 * Math.sin(t * 2.6), 0); phone.scale.setScalar(1.2); phone.rotation.set(0, p[3] + 0.05 * Math.sin(t * 1.7), p[4] + 0.05 * hit(t, w(149), 3, 5) + 0.04 * hit(t, T.phone, 8, 7));
-      P.group.visible = true; P.group.scale.setScalar(0.27); P.group.position.set(0, 0.06, 0.24); P.group.rotation.set(0, 0.42 + 0.12 * Math.sin(t * 3), 0.1 * Math.sin((t - w(150)) * 9) * E(t, w(150), w(150) + 0.1) * (1 - E(t, w(151), w(152))));
+      P.group.visible = true; P.group.scale.set(0.27, 0.27, 0.05); P.group.position.set(0, 0.06, 0.12); P.group.rotation.set(0, 0.42 + 0.12 * Math.sin(t * 3), 0.1 * Math.sin((t - w(150)) * 9) * E(t, w(150), w(150) + 0.1) * (1 - E(t, w(151), w(152))));
       P.pose({curl: [0.7, 0.05 + 0.25 * Math.max(0, Math.sin((t - w(150)) * 8)) * (1 - E(t, w(151), w(152))), 0.8, 0.95, 1.02], pull: crack(t, T.phone, 0.25, 0.3), t}); phone.updateMatrixWorld(true);
     } else P.group.visible = false;
     const HN = {A, L, P} as const;

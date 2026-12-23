@@ -146,26 +146,26 @@ const BX = 110, BY = 106, BW = 820, BH = 910;
 type Cue = [number, string, number];
 const D: Record<string, string> = {crack: S_CRACK, creak: S_CREAK, dull: S_DULL, bpop: S_BPOP, gloop: S_GLOOP, lid: S_LID, tick: S_TICK, flip: S_FLIP, pages: S_PAGES, scan: S_SCAN,
   ding: S_DING, plates: S_PLATES, cheer: S_CHEER, plane: S_PLANE, air: S_AIR, slide: S_SLIDE, low: S_LOW};
-const CK = 0.5; // the signature crack
+const CK = 0.28; // the signature crack: ~9 dB under the voice; everything else ~14-20 dB under it (measured on 50 ms windows)
 export const SFX: Cue[] = [
   [0.3, 'd:creak', 0.1], [T.hook, 'd:crack', CK], [HOOK_OUT, 'whoosh', 0.05],                                   // 1
-  [T.tug1 - 0.02, 'd:dull', 0.2], [T.tug2 - 0.02, 'd:dull', 0.2], [w(13), 'swish', 0.05],                       // 2
-  [w(19), 'd:air', 0.07], [w(20) - 0.1, 'd:gloop', 0.1], [T.gone, 'd:bpop', 0.2],                               // 3
-  [w(27), 'whoosh', 0.06], [w(29), 'swish', 0.05], [w(32), 'pop', 0.12],                                        // 4
+  [T.tug1 - 0.02, 'd:dull', 0.12], [T.tug2 - 0.02, 'd:dull', 0.12], [w(13), 'swish', 0.05],                       // 2
+  [w(19), 'd:air', 0.07], [w(20) - 0.1, 'd:gloop', 0.042], [T.gone, 'd:bpop', 0.07],                               // 3
+  [w(27), 'whoosh', 0.06], [w(29), 'swish', 0.05], [w(32), 'pop', 0.078],                                        // 4
   [w(34), 'whoosh', 0.05],                                                                                      // 5
-  [w(38), 'd:air', 0.13], [w(40), 'd:tick', 0.08], [w(40) + 0.3, 'd:tick', 0.08], [w(43), 'd:gloop', 0.18], [w(46) + 0.15, 'd:creak', 0.16], // 6
-  [T.boom, 'd:crack', CK * 1.15], [w(52) + 0.02, 'd:low', 0.07], [T.jar, 'swish', 0.06], [T.lid, 'd:lid', 0.24],
+  [w(38), 'd:air', 0.13], [w(40), 'd:tick', 0.08], [w(40) + 0.3, 'd:tick', 0.08], [w(43), 'd:gloop', 0.076], [w(46) + 0.15, 'd:creak', 0.16], // 6
+  [T.boom, 'd:crack', CK * 1.15], [w(52) + 0.02, 'd:low', 0.07], [T.jar, 'swish', 0.06], [T.lid, 'd:lid', 0.101],
   [w(57), 'd:air', 0.07], [w(59), 'd:tick', 0.1], [w(59) + 0.17, 'd:tick', 0.1], [w(59) + 0.34, 'd:tick', 0.1], [w(59) + 0.51, 'd:tick', 0.1], [w(61), 'd:creak', 0.1], [T.c7, 'd:crack', CK], // 7
-  [w(66), 'whoosh', 0.06], ...T.beats.flatMap((b): Cue[] => [[b, 'd:tick', 0.14], [b + 0.02, 'd:flip', 0.12]]), [w(72), 'tremble', 0.05], [w(73) + 0.05, 'd:pages', 0.14], [w(73) + 0.12, 'pop', 0.08], // 8
+  [w(66), 'whoosh', 0.06], ...T.beats.flatMap((b): Cue[] => [[b, 'd:tick', 0.14], [b + 0.02, 'd:flip', 0.12]]), [w(72), 'tremble', 0.04], [w(73) + 0.05, 'd:pages', 0.14], [w(73) + 0.12, 'pop', 0.052], // 8
   [w(75), 'whoosh', 0.06], [w(77), 'swish', 0.06], [T.c9, 'd:crack', CK * 0.95], [T.c9b, 'd:crack', CK * 0.6], [T.c9c, 'd:crack', CK * 0.6], // 9
-  ...[0, 1, 2, 3, 4, 5].map((k): Cue => [w(90) + 0.06 + k * 0.075, 'd:tick', 0.08]), [w(90) + 0.52, 'd:ding', 0.08],
-  [w(92), 'whoosh', 0.05], [w(93), 'pop', 0.05], [w(97), 'whoosh', 0.05], [w(97) + 0.2, 'pop', 0.08], [w(97) + 0.32, 'pop', 0.08], [w(101), 'tremble', 0.05], [w(105), 'swish', 0.08], // 10-11
-  [w(110), 'd:slide', 0.07], [w(114) + 0.1, 'd:scan', 0.09], [w(119), 'pop', 0.1], [MYST[0] + 0.05, 'd:low', 0.08],                            // 12
-  [FLIP, 'd:ding', 0.16],                                                                                       // 13
-  [w(122) - 0.05, 'd:air', 0.12], [w(122) + 0.45, 'd:plates', 0.13], [w(127) + 0.1, 'd:slide', 0.08], [w(131) + 0.28, 'pop', 0.1], // 14
-  [w(134), 'd:air', 0.06], [w(136), 'twinkle', 0.12], [w(138) - 0.05, 'd:cheer', 0.1], [w(142), 'whoosh', 0.06], [w(146), 'd:slide', 0.08], // 15
+  ...[0, 1, 2, 3, 4, 5].map((k): Cue => [w(90) + 0.06 + k * 0.075, 'd:tick', 0.08]), [w(90) + 0.52, 'd:ding', 0.044],
+  [w(92), 'whoosh', 0.05], [w(93), 'pop', 0.033], [w(97), 'whoosh', 0.05], [w(97) + 0.2, 'pop', 0.052], [w(97) + 0.32, 'pop', 0.052], [w(101), 'tremble', 0.04], [w(105), 'swish', 0.08], // 10-11
+  [w(110), 'd:slide', 0.07], [w(114) + 0.1, 'd:scan', 0.09], [w(119), 'pop', 0.065], [MYST[0] + 0.05, 'd:low', 0.08],                            // 12
+  [FLIP, 'd:ding', 0.088],                                                                                       // 13
+  [w(122) - 0.05, 'd:air', 0.12], [w(122) + 0.45, 'd:plates', 0.13], [w(127) + 0.1, 'd:slide', 0.08], [w(131) + 0.28, 'pop', 0.065], // 14
+  [w(134), 'd:air', 0.06], [w(136), 'twinkle', 0.072], [w(138) - 0.05, 'd:cheer', 0.17], [w(142), 'whoosh', 0.06], [w(146), 'd:slide', 0.08], // 15
   [w(147), 'whoosh', 0.07], [w(149) - 0.02, 'd:plane', 0.13], [T.phone, 'd:crack', CK * 0.45],                  // 16
-  [w(154) - 0.12, 'swish', 0.12], [w(154), 'pop', 0.12], [w(155), 'twinkle', 0.2],                              // 17
+  [w(154) - 0.12, 'swish', 0.12], [w(154), 'pop', 0.078], [w(155), 'twinkle', 0.12],                              // 17
 ];
 const sfxFile = (n: string) => (n.startsWith('d:') ? D[n.slice(2)] : staticFile(`elfahman/sfx/${n}.wav`));
 
