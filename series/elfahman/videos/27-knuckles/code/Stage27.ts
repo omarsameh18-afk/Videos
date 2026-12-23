@@ -326,7 +326,7 @@ export const buildStage = (url: string, rest = false) => async (): Promise<Stage
       const v = on(t, w(122) - 0.02, w(134) + 0.75); wall.visible = v; duo.forEach((d) => { d.visible = on(t, w(131) - 0.05, w(134) + 0.75); });
       if (v) {
         const sl = E(t, w(127) - 0.1, w(130) + 0.32), back = E(t, w(131) - 0.02, w(133) + 0.1), out = E(t, w(134) - 0.05, w(134) + 0.7);
-        wall.position.set(0, sl * 5.6 + 0.12 * (t - w(122)) + out * 7, -11 * back); wall.rotation.set(0, 0.05 * Math.sin(t * 1.3), 0);
+        wall.position.set(0, sl * 3.4 + 0.12 * (t - w(122)) + out * 7, -11 * back); wall.rotation.set(0, 0.05 * Math.sin(t * 1.3), 0);
         plateM.color.copy(C0[0]).lerp(CP[0], back); bonesM.color.copy(C0[1]).lerp(CP[1], back); lineM.color.copy(C0[2]).lerp(CP[2], back);
         tiles.forEach((p, i) => { const col = i % 4, row = Math.floor(i / 4), d = Math.min(1.35, row * 0.1 + col * 0.045 + rand(i) * 0.1), u = seg(t, w(122) + d, w(122) + d + 0.5), e = 1 - (1 - u) ** 3; p.visible = u > 0;
           p.position.set((col - 1.5) * 0.56 + (1 - e) * (rand(i + 50) - 0.5) * 7, 1.72 - row * 0.72 + (1 - e) * (rand(i + 90) - 0.5) * 5, -13 * (1 - e)); p.rotation.set((1 - e) * 2.2 * (rand(i + 7) - 0.5), (1 - e) * 4 * (rand(i + 13) - 0.5), 0.04 * hit(t, w(122) + d + 0.42, 5, 8)); });
