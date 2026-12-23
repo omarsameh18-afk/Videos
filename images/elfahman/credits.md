@@ -590,3 +590,21 @@ Account before (`account_get_usage`): **68,952 / 131,000 used -> 62,048 left**. 
 | **Fix round total** | | | **143** |
 
 Account after (`account_get_usage`): **69,095 / 131,000 used -> 61,905 left** (moved by exactly 143; no 2nd generation). **Episode 26 total: 1,049.**
+
+
+## Episode 27 — طرقعة الصوابع (2026-12-23)
+
+Account before (`account_get_usage`, before any generation): **79,216 / 131,000 used -> 51,784 left**. Hard cap 1,900. Flow "Elfahman 27 knuckles" (`PpcakFjFfC3Ngi74iHC9`).
+
+| Item | Model / settings | Generation ID | Credits |
+|---|---|---|---|
+| Pre-test 1: lines 1, 6, 12, 14, 15 (`series/elfahman/videos/27-knuckles/pretest1.sent.txt`) | eleven_v4, Fodoly | jij4307sEbvqj8bJojuU | 235 |
+| Its independent Scribe transcript: every watched word right except طرقع (heard as "ترقع") -> fix طَرْأَع | eleven_scribe_v1 | 2bIKIXF70Zwuehs7kkpf | 143 |
+| Pre-test 2: line 1 with the fix (`pretest2.sent.txt`) | eleven_v4, Fodoly | BfvXomSpuSiY5eORxhvh | 25 |
+| Its transcript: "طرقع صباعك دلوقتي. الصوت ده مش عضمك" -> ok | eleven_scribe_v1 | dveiKEhZsChVlIOPWUYM | 18 |
+| Voice: ONE full take of `voice.sent.txt`, 62.0 s raw | eleven_v4, Fodoly | uyQpjiIFLL5rinamiWRD | 605 |
+| Word timing: local forced alignment (`series/elfahman/tools/align_local.py`; checked against the paid pre-test timing: 63 / 63 words, mean error 0.02 s) | local | – | 0 |
+| Pictures: none. 3D: the repo's own kit (`src/elfahman/lib3d`), no downloads. SFX synthesized (`series/elfahman/tools/knuckles_sfx.py`) | – | – | 0 |
+| **Episode 27 total** | | | **1,026** |
+
+Account after (`account_get_usage`): **80,242 / 131,000 used -> 50,758 left** (moved by exactly 1,026; under the 1,900 cap).
