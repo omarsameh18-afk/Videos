@@ -608,3 +608,25 @@ Account before (`account_get_usage`, before any generation): **79,216 / 131,000 
 | **Episode 27 total** | | | **1,026** |
 
 Account after (`account_get_usage`): **80,242 / 131,000 used -> 50,758 left** (moved by exactly 1,026; under the 1,900 cap).
+
+
+## Episode 28: cotton in the ear (pictures, 2026-12-26, made in the planning chat)
+
+Model gpt-image-2.5-sunburst, one generation each, files in `public/elfahman/28/`. Fictional people.
+
+| Picture | Generation ID | Credits |
+|---|---|---|
+| ear.png | 5TdObtKaejqr6xul8v48 | 337 |
+| canal.png | BygeUssYPm3yqwNEmGT8 | 190 |
+| canal_clean.png | jGwmgmTEZi82Lsu4rD31 | 190 |
+| swab_push.png | EpS8v4tNs8peUO07xpTK | 190 |
+| canal_plug.png | YhjKc5IwxLVqfeRyXwqB | 190 |
+| section.png | 3ii6N0P69iy8hZLsDuhz | 190 |
+| towel.png | Qv39JaVzQyLEAw3uRDO3 | 190 |
+| man_pain.png | Q4J5ZxmNLEtOEOcwgy9O | 433 |
+| man_fall.png | dbCYEUVTLoZ4oQXoD6QY | 433 |
+| man_head.png | BGDPxi24v5dBSNRpS4uC | 433 |
+| doctor.png | B9U7FGk8vZz1EcTyRW3m | 433 |
+| **Pictures total** | | **3,209** |
+
+Account after the pictures: 105,108 / 131,000 used. Cap for the whole video: 4,500, so the voice may use at most 1,250.
