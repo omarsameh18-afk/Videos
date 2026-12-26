@@ -630,3 +630,16 @@ Model gpt-image-2.5-sunburst, one generation each, files in `public/elfahman/28/
 | **Pictures total** | | **3,209** |
 
 Account after the pictures: 105,108 / 131,000 used. Cap for the whole video: 4,500, so the voice may use at most 1,250.
+
+### Episode 28: voice (2026-12-26)
+
+ElevenLabs v4 (`eleven_v4`), voice Fodoly `XFkxnO6GgzVSxqEN2NVq`, one take each.
+
+| Step | Generation ID | Credits |
+|---|---|---|
+| Pre-test, lines 1, 2, 7, 11, 12 (17.5 s) | OEQWOjlaDM6lsB8XbBIm | 183 |
+| Transcript of the pre-test (all 42 words right, no fix needed) | jWowyh0hFcRVrvOZnT5F | 96 |
+| Full take, 16 lines (56.7 s raw, 54.96 s after pacing) | HfCHuSJt5FwI4LZJqz51 | 542 |
+| **Voice total (cap 1,250)** | | **821** |
+
+Account: 105,108 before, 105,929 / 131,000 after. Whole episode: 3,209 + 821 = 4,030 (cap 4,500). Sounds, thumbnail and video were made locally: 0 credits.

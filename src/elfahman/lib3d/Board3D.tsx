@@ -23,7 +23,9 @@ export const Board3D: React.FC<{t: number; cam: Cam; build: () => Promise<Stage>
     const c = stage.camera; c.aspect = b.w / b.h; c.setViewOffset(b.w, b.h, -b.x, -b.y, 1080, 1920); c.updateProjectionMatrix();
     R.current.render(stage.scene, c); continueRender(h);
   });
-  const i = BOARD.border * b.k, cl = (v: number) => Math.max(0, v);
+  const i = BOARD.border * b.k, cl = (v: number) => Math.max(0, v), q = (BOARD.r - BOARD.border) * b.k;
+  // a corner that lies outside the frame is not rounded (else the board's paper shows in the corners of the screen when the camera is INSIDE)
+  const L = b.x + i < 0, U = b.y + i < 0, Rt = 1080 - b.x - b.w + i < 0, B = 1920 - b.y - b.h + i < 0, c = (a: boolean, d: boolean) => `${a || d ? 0 : q}px`;
   return <canvas ref={ref} width={1080} height={1920} style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920,
-    clipPath: `inset(${cl(b.y + i)}px ${cl(1080 - b.x - b.w + i)}px ${cl(1920 - b.y - b.h + i)}px ${cl(b.x + i)}px round ${(BOARD.r - BOARD.border) * b.k}px)`}} />;
+    clipPath: `inset(${cl(b.y + i)}px ${cl(1080 - b.x - b.w + i)}px ${cl(1920 - b.y - b.h + i)}px ${cl(b.x + i)}px round ${c(L, U)} ${c(Rt, U)} ${c(Rt, B)} ${c(L, B)})`}} />;
 };
