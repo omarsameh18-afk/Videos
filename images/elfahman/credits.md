@@ -643,3 +643,20 @@ ElevenLabs v4 (`eleven_v4`), voice Fodoly `XFkxnO6GgzVSxqEN2NVq`, one take each.
 | **Voice total (cap 1,250)** | | **821** |
 
 Account: 105,108 before, 105,929 / 131,000 after. Whole episode: 3,209 + 821 = 4,030 (cap 4,500). Sounds, thumbnail and video were made locally: 0 credits.
+
+## Episode 29: the bouncing leg (pictures, 2026-12-30, made in the planning chat)
+
+Model gpt-image-2.5-sunburst, 2K high. A reference picture raises the price from 275 to 518; 1:1 costs 667. Masks and depth maps: local, 0 credits (`make_depth.py`).
+
+| Picture | Generation ID | Credits |
+|---|---|---|
+| leg.png (key picture, 2048x2048) | SXWR102kLSYwbgH60XaC | 667 |
+| tunnel (dropped after the critic) | VxTUkSfGtrlOp05Yp1Rj | 275 |
+| cutaway.png | Upy7KgDAitVFlrJzNUtm | 275 |
+| body.png | hTHvtkPtCvD89F7umSyu | 518 |
+| chair.png | bgmvu2FIx0s0G0JGyTKn | 518 |
+| shoe.png (2nd) | vTBRCTLxqyx0OyitHH8h | 275 |
+| ankles.png (2nd) | 1aD6p0reM2LEed2fAW3I | 275 |
+| shoe, 1st (rejected) | 19U7PR6Gtgm8DwVVBziT | 518 |
+| ankles, 1st (rejected) | ZbnLGPEqhJ18vMD6HTUY | 518 |
+| **Pictures total** | | **3,839** |
