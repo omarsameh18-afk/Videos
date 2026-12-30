@@ -74,19 +74,19 @@ for t in land:
 for t in top:
     if t < at(2, 1): cue(t, 'lubdub', HB)
     if K['c13'] <= t: cue(t, 'lubdub', HB, min(1, 0.6 + (t - K['c13']) * 0.5))
-    if at(12, 3) - 0.05 <= t < K['c13']: cue(t, 'lubdub', HB)                                       # 12: the heart returns on "بتتهز"
+    if at(12, 2) - 0.05 <= t < K['c13']: cue(t, 'lubdub', HB)                                       # 12: the heart returns on "بتتهز"
 t, gap, g = at(2, 1) + 0.12, 0.40, 1.0
 while t < at(2, 6) - 0.05: cue(t, 'lubdub', HB, g); t += gap; gap *= 1.28; g *= 0.74                 # 2: slower, softer, then nothing on "بينام"
 cue(K['in0'], 'air', 0)
 cue(at(3, 5) - 0.05, 'flow', 1)                                                                     # 3: down, on "بينزل"
-cue(at(4, 1), 'lift', 0); cue(at(4, 5) - 0.05, 'lift', -2)                                          # 4: two tries
+cue(at(4, 2), 'lift', 0); cue(at(4, 6) - 0.05, 'lift', -2)                                          # 4: two tries
 for n in (2, 6, 7): cue(at(5, n), 'deep', 8 if n == 2 else 6)                                       # 5: سمانة · قلبك · التاني
 cue(K['lift'], 'squeeze', 0); cue(K['sq'], 'squeeze', 3); cue(K['jump'] - 0.06, 'up', 2)            # 6
 cue(K['shut'] + 0.02, 'valve', 4)                                                                   # 7
 cue(K['pool'] - 0.1, 'fill', 0); cue(K['tight'] - 0.05, 'creak', 1)                                 # 8
 t = K['hrs'] - 0.1
 while t < K['legs'] - 0.02: cue(t, 'tick', -1); t += 0.085                                          # 9: three hours
-cue(at(11, 2) - 0.02, 'dull', 3)                                                                    # 11: "ورمت"
+cue(at(11, 4) - 0.02, 'dull', 3)                                                                    # 11: "ورمت"
 cue(K['out0'], 'air', -3)
 with wave.open(D + 'audio/sfx_mix.wav', 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
 json.dump(sorted(cues), open(D + 'audio/sfx_cues.json', 'w'), ensure_ascii=False)

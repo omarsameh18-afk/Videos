@@ -2,6 +2,7 @@
 import * as T from 'three';
 import {FOV, D0, card, loadPic, shadow} from '../../../../../src/elfahman/lib3d/pic3d';
 import {at, beatAt, cells, relief, rnd} from '../../../../../src/elfahman/lib3d/relief3d';
+import {CN, CR, cellPos} from './cells29';
 const sm = (a: number, b: number, x: number) => { const u = Math.min(1, Math.max(0, (x - a) / (b - a))); return u * u * (3 - 2 * u); };
 export const build29 = async () => {
   const f = (n: string) => loadPic(`elfahman/29/${n}.png`);
@@ -24,24 +25,19 @@ export const build29 = async () => {
   const dn = P([[722, 680], [712, 770], [690, 880], [690, 990], [640, 1050], [520, 1075], [430, 1120], [372, 1190], [365, 1250], [392, 1330], [395, 1430], [390, 1560], [380, 1670], [300, 1760], [190, 1805]]);
   const tex = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d')!, g = x.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, 'rgba(255,205,160,.75)'); g.addColorStop(0.25, 'rgba(255,95,60,.55)'); g.addColorStop(1, 'rgba(255,40,20,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return new T.CanvasTexture(c); })();
   const drops = Array.from({length: 15}, () => { const q = new T.Sprite(new T.SpriteMaterial({map: tex, blending: T.AdditiveBlending, depthTest: false, depthWrite: false, transparent: true})); return q; }); grp('body', B.mesh, ...drops);
-  const setBody = (t: number, go: number) => { B.set({t}); B.u.beat.value.set(beatAt(t, 1.25), 0); B.u.awake.value.set(1, 0.35); drops.forEach((d, i) => { const u = go * 1.45 - i * 0.03, on = u > 0 && u < 1; d.visible = on; if (on) { d.position.copy(dn.getPoint(u)); d.scale.setScalar((0.044 - i * 0.0018) * (1 + 0.15 * Math.sin(t * 20 + i))); } }); };
-  // CUTAWAY (lines 4-8). squeeze 0..1, open 0..1 (the gate), glow = the muscles light up
+  const setBody = (t: number, go: number, pool = 0) => { B.set({t}); B.u.beat.value.set(beatAt(t, 1.25), 0); B.u.awake.value.set(1, 0.35); drops.forEach((d, i) => { const u = go * 1.45 - i * 0.03 * (1 - 0.45 * pool), on = u > 0 && u < 1; (d.material as T.SpriteMaterial).opacity = 1 - 0.34 * pool; d.visible = on; if (on) { d.position.copy(dn.getPoint(u)); d.scale.setScalar((0.044 - i * 0.0018) * (1 + 0.15 * Math.sin(t * 20 + i))); } }); };
+  // CUTAWAY (lines 6-7). squeeze 0..1, open 0..1 (the gate), glow = the muscles light up
   const C = relief(cut, {h: 1.06, relief: 0.16, uniforms: {squeeze: {value: 0}, open: {value: 0}, glow: {value: 0}, sleep: {value: 0}},
     bulge: `{ float x = abs(p.x - 567.); z = x < 172. ? .45 * sqrt(1. - pow(x / 172., 2.)) : .9 * sqrt(max(0., 1. - pow((x - 400.) / 235., 2.))); }`,
     warp: `{ float dx = p0.x - 567., x = abs(dx), hw = 172., by = exp(-pow((p0.y - 1420.) / 420., 2.)) , n = .46 * squeeze * by; o.x += x < hw ? -dx * n : -sign(dx) * hw * n * (1. - smoothstep(hw, 560., x)); }`,
     paint: `{ float dx = p.x - 567., x = abs(dx), g = 106. * open, W = 134., al = min(1., open * 6.) * smoothstep(640., 740., p.y) * (1. - smoothstep(930., 1010., p.y)) * (1. - smoothstep(118., 134., x));
       if (g > .5 && x < W) { vec2 s2 = x < g ? vec2(p.x, mix(610., 1040., smoothstep(640., 1010., p.y))) : vec2(567. + sign(dx) * W * (x - g) / (W - g), p.y); vec3 a = x < g ? mix(texture2D(m, vec2(p.x, sz.y - (380. + (p.y - 640.) * .6)) / sz).rgb, texture2D(m, vec2(p.x, sz.y - (1050. + (p.y - 640.) * .6)) / sz).rgb, smoothstep(660., 990., p.y)) : texture2D(m, vec2(s2.x, sz.y - s2.y) / sz).rgb; c = mix(c, a, al); }
       float mu = smoothstep(185., 230., x); c += mu * vec3(.34, .07, .03) * glow * (.35 + c.r); c = mix(c, vec3(dot(c, vec3(.3,.59,.11))) * vec3(.62,.6,.78), sleep * .72); }`});
-  const N = 62, RB = cells(N, 0.021); grp('cutaway', C.mesh, RB.mesh);
-  const VY = at(C, 567, 872)[1]; // where the gate closes
-  // hop: a try that falls back (0..1) · up: 0 = all below the gate, 1 = all shot up and settled on the closed gate
-  const setCut = (t: number, o: {squeeze?: number; open?: number; glow?: number; sleep?: number; hop?: number; up?: number}) => {
-    const {squeeze = 0, open = 0, glow = 0, sleep = 0, hop = 0, up = 0} = o; C.set({t, squeeze, open, glow, sleep});
-    for (let i = 0; i < N; i++) {
-      const a = rnd(i), b = rnd(i, 2), c = rnd(i, 3), y0 = -0.50 + 0.36 * Math.pow(a, 1.25), wx = 0.050, x0 = (b * 2 - 1) * wx + 0.004 * Math.sin(t * 1.7 + i), z = 0.03 + 0.055 * c;
-      const yS = VY + 0.035 + 0.33 * Math.pow(rnd(i, 5), 1.4), w = Math.min(1, Math.max(0, up * 1.55 - 0.55 * (1 - a))), top = 0.72 + 0.2 * b, y1 = y0 + (top - y0) * Math.sin(Math.min(1, w / 0.55) * Math.PI / 2), y = w < 0.55 ? y1 : top + (yS - top) * sm(0.55, 1, w);
-      const near = Math.exp(-Math.pow((y - VY) / 0.05, 2)) * (w > 0 && w < 0.5 ? 1 : 0), nar = 1 - 0.62 * squeeze * Math.exp(-Math.pow((y + 0.205) / 0.24, 2)), x = x0 * nar * (1 - 0.35 * near) * (y > VY ? 0.95 : 1);
-      RB.put(i, x, y + hop * (0.10 + 0.10 * b) * (1 - w) + 0.004 * Math.sin(t * 2.3 + i * 1.7), z, t * (0.35 + 1.1 * (w > 0 && w < 1 ? 1 : 0)) * (0.6 + c), 0.9 + 0.35 * c); }
+  const RB = cells(CN, CR); grp('cutaway', C.mesh, RB.mesh);
+  // 24 cells in 3 lanes and 8 rows that keep their order (./cells29.ts) · up: 0 = all below the gate, 0.5 = shot through, 1 = settled on the closed gate
+  const setCut = (t: number, o: {squeeze?: number; open?: number; glow?: number; up?: number}) => {
+    const {squeeze = 0, open = 0, glow = 0, up = 0} = o; C.set({t, squeeze, open, glow});
+    for (let i = 0; i < CN; i++) { const p = cellPos(i, {t, squeeze, up}); RB.put(i, ...p, t * (0.5 + 0.5 * rnd(i, 3)) + 5 * up * (0.5 + rnd(i, 2)), 1); }
     RB.done(); };
   // SHOE: swell 0..1, pool 0..1 = dark blood rises in the leg
   const SH = relief(shoe, {h: 1.06, relief: 0.13, depth: shoeD, uniforms: {swell: {value: 0}, pool: {value: 0}},
@@ -56,7 +52,7 @@ export const build29 = async () => {
   const setChair = (t: number, o: {down?: number; day?: number; awakeStill?: number}) => { const {down = 0, day = 0, awakeStill = 0} = o; CH.set({t, down, day}); CH.u.beat.value.set(0, down); CH.u.awake.value.set(awakeStill, 1); hh.rotation.z = -(0.9 + day * 1.5708); mh.rotation.z = -(day * 6 * Math.PI); };
   // ANKLES: puff 0..1 = the still ankle, glow 0..1 = the moving leg's calf
   const A = relief(ank, {h: 1.06, relief: 0.10, depth: ankD, uniforms: {puff: {value: 0}, glow: {value: 0}, dimL: {value: 0}, dimR: {value: 0}},
-    warp: `{ vec2 e = (p0 - vec2(278., 1120.)) / vec2(190., 150.); float k = exp(-dot(e, e)); o.x += (p0.x - 278.) * (-.10 + .15 * puff) * k; z += .35 * puff * k; }`,
+    warp: `{ vec2 e = (p0 - vec2(278., 1120.)) / vec2(190., 150.); float k = exp(-dot(e, e)); o.x += (p0.x - 278.) * (-.10 + .07 * puff) * k; z += .15 * puff * k; }`,
     paint: `{ vec2 e = (p - vec2(915., 420.)) / vec2(150., 330.); float k = q.b * exp(-dot(e, e) * 1.3); c += vec3(.75, .16, .07) * k * glow; float r = smoothstep(480., 660., p.x); c *= 1. - .62 * dimL * (1. - r) - .62 * dimR * r; float ring = exp(-pow((p.y - 978.) / 26., 2.)) * smoothstep(420., 380., p.x) * smoothstep(120., 160., p.x) * q.b; c *= 1. - .30 * ring * puff; }`});
   grp('ankles', A.mesh);
   return {scene: s, camera: cam, L, B, C, SH, CH, A, setBody, setCut, setChair,

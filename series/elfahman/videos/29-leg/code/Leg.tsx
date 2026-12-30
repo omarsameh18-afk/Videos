@@ -21,14 +21,14 @@ export const LEG_DURATION_S = END;
 const CS = 0.42, W = '#fff', CHAR_X = 540 - (CANVAS[0] * CS) / 2, CHAR_Y = DESK_SCREEN_Y - 1450 * CS, BACK = END - 0.15;
 
 // ============================================================ character (seen in lines 1 and 13 only; `shocked` has no mouth sprites, so its mouth stays as drawn)
-export const POSES: PoseKey[] = [[0, 'shocked'], [T.c3, 'explain'], [at(13, 6), 'worried'], [at(13, 7), 'point_up'], [END - 0.3, 'shocked']];
+export const POSES: PoseKey[] = [[0, 'shocked'], [T.c3, 'explain'], [at(13, 8), 'worried'], [at(13, 9), 'point_up'], [END - 0.3, 'shocked']];
 const TALKABLE: Pose[] = ['explain', 'point_up', 'worried'], MOUTH = mouthStates((ENV as {level: number[]}).level), BLINKS = blinkTimes(END, 29);
 const BREATH = Math.round(0.27 * END) / (0.27 * END); // whole breaths in the video, so the loop closes
 
 // ============================================================ captions (from line 2): 2-3 words, colours by word as in Look29
-const YEL = ['قلبك', 'التاني!', 'التاني.', 'القلب', 'صدرك', 'بسهولة.', 'سمانة', 'السمانة', 'كعبك', 'بتعصر', 'بوابة', 'تلات', 'ساعات،', 'نفس', 'ونفس'],
-  REDS = ['بينام،', 'تورم!', 'يزقه', 'ينط', 'بتقفل…', 'بيركن', 'تضيق', 'ممنوع', 'تتحرك.', 'ورمت', 'إوعى', 'توقفها!'];
-const SIZES = [[2, 2, 3, 3], [2, 3, 2, 2], [3, 2, 3], [2, 2, 2, 2], [2, 2, 2, 1, 3], [3, 3], [3, 3, 2, 2], [3, 2, 2, 2, 2, 1, 2], [3, 2], [2, 2], [2, 2, 2, 2], [2, 2, 2, 1, 2, 1]]; // words per card, lines 2-13
+const YEL = ['قلبك', 'التاني!', 'التاني.', 'القلب', 'صدرك', 'بسهولة.', 'سمّانة', 'السمّانة', 'كعبك،', 'بتعصر', 'وبوابة', 'صغيرة', 'تلات', 'ساعات،', 'نفس', 'ونفس'],
+  REDS = ['بينام،', 'تورم!', 'تزقه', 'بيطلع', 'بتقفل', 'بيتجمع', 'ضاقت', 'ممنوع', 'تتحرك.', 'ورمت', 'إوعى', 'تبطّل!'];
+const SIZES = [[3, 1, 3, 3], [2, 3, 2, 2], [2, 2, 2, 3], [2, 2, 2, 2], [2, 2, 3, 3], [2, 2, 2, 2], [2, 2, 3, 2, 3], [3, 2, 2, 2, 2, 1, 2], [3, 2], [2, 2, 2], [3, 1, 3, 1], [2, 2, 3, 2, 2, 1]]; // words per card, lines 2-13
 // his face (world y 925-1095 + duck) crosses the captions' band while he goes down and comes back: no caption in those moments
 const FACE_X: [number, number][] = (() => { const o: [number, number][] = []; let a = -1;
   for (let f = Math.floor(T.in0 * FPS); f <= END * FPS; f++) { const t = f / FPS, c = camera(t), d = duck(t), y = (wy: number) => 960 + (wy + d - c.y) * 1000 / (1000 - c.z), h = d > 0.5 && y(1095) > 1325 && y(925) < 1450;
@@ -49,7 +49,7 @@ export const GROUPS: Group[] = (() => {
 const Ln: React.FC<{y: number; fs: number; p: [string, string][]}> = ({y, fs, p}) => <text x={510} y={y} textAnchor="middle" direction="rtl" fontFamily="Cairo" fontWeight={900} fontSize={fs} stroke="#000" strokeWidth={fs * 0.2} strokeLinejoin="round" paintOrder="stroke">{p.map(([x, c], i) => <tspan key={i} fill={c}>{x}{i < p.length - 1 ? ' ' : ''}</tspan>)}</text>;
 const HookCard: React.FC<{t: number}> = ({t}) => {
   const back = t > BACK, up = E(t, T.hookOut, T.hookOut + 0.2) * 900; if (!back && t >= T.hookOut + 0.2) return null;
-  return <svg width={1080} height={1920} style={{position: 'absolute'}}><g transform={`translate(0 ${back ? 0 : -up})`} opacity={back ? 1 : 1 - up / 900}><Ln y={762} fs={82} p={[['رجلك اللي بتتهز دي…', W]]} /><Ln y={866} fs={98} p={[['بتشغل', '#FFD23F']]} /><Ln y={984} fs={108} p={[['قلبك التاني!', '#FF5A4E']]} /></g></svg>;
+  return <svg width={1080} height={1920} style={{position: 'absolute'}}><g transform={`translate(0 ${back ? 0 : -up})`} opacity={back ? 1 : 1 - up / 900}><Ln y={762} fs={82} p={[['رجلك اللي بتهزها دي…', W]]} /><Ln y={866} fs={98} p={[['بتشغل', '#FFD23F']]} /><Ln y={984} fs={108} p={[['قلبك التاني!', '#FF5A4E']]} /></g></svg>;
 };
 
 const build = async (): Promise<Stage> => { const k = await build29(); return {scene: k.scene, camera: k.camera, update: (t) => direct(k, t)}; };

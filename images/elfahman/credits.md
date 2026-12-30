@@ -675,3 +675,17 @@ ElevenLabs v4 (`eleven_v4`), voice Fodoly `XFkxnO6GgzVSxqEN2NVq`, one take each.
 | **Voice total (cap 1,250)** | | **947** |
 
 Account: 17,260 before, 18,207 / 146,071 after. Whole episode: 3,839 + 947 = 4,786. Sounds, thumbnail and video were made locally: 0 credits.
+
+### Episode 29: voice, second script (2026-12-30, wording and pronunciation fix)
+
+Same voice and settings. All transcripts were made locally (faster-whisper medium): 0 credits.
+
+| Step | Generation ID | Credits |
+|---|---|---|
+| Pre-test 1, lines 1, 2, 5, 8, 12, 13 | NGgp5do5P7hqDA560jAB | 245 |
+| Pre-test 2, parts of lines 2, 5, 13 with other spellings (not better) | WvLyxEcWPasd028CmWS3 | 90 |
+| Pre-test 3, line 5 with another spelling (not better) | Bu1RD5RPvWtBou5GRfTB | 39 |
+| Full take, 13 lines, spelling as in the brief (50.56 s raw, 49.97 s after pacing) | piLLdw62xP5WSYe6VREB | 482 |
+| **Fix total (cap 1,100)** | | **856** |
+
+Account: 18,207 before, 19,063 / 146,071 after. Whole episode: 3,839 + 947 + 856 = 5,642. Pictures, sounds and video: 0 credits.
