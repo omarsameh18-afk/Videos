@@ -1,0 +1,622 @@
+[
+ {
+  "b": 1,
+  "kind": "mid",
+  "own": 0.067,
+  "len": 0.067,
+  "at": 0.536,
+  "after": "اللي",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 3,
+  "kind": "dots",
+  "own": 0.242,
+  "len": 0.22,
+  "at": 1.364,
+  "after": "دي…",
+  "measured": 0.193,
+  "start": 1.379
+ },
+ {
+  "b": 5,
+  "kind": "mid",
+  "own": 0.107,
+  "len": 0.107,
+  "at": 2.462,
+  "after": "قلبك",
+  "measured": 0.101,
+  "start": 2.47
+ },
+ {
+  "b": 6,
+  "kind": "sentence",
+  "own": 0.439,
+  "len": 0.439,
+  "at": 2.856,
+  "after": "التاني!",
+  "measured": 0.432,
+  "start": 2.864
+ },
+ {
+  "b": 9,
+  "kind": "mid",
+  "own": 0.052,
+  "len": 0.052,
+  "at": 4.014,
+  "after": "ساكتة",
+  "measured": 0.046,
+  "start": 4.018
+ },
+ {
+  "b": 10,
+  "kind": "dots",
+  "own": 0.294,
+  "len": 0.294,
+  "at": 4.765,
+  "after": "بالساعات…",
+  "measured": 0.28,
+  "start": 4.778
+ },
+ {
+  "b": 13,
+  "kind": "comma",
+  "own": 0.309,
+  "len": 0.235,
+  "at": 5.989,
+  "after": "بينام،",
+  "measured": 0.208,
+  "start": 6.015
+ },
+ {
+  "b": 16,
+  "kind": "sentence",
+  "own": 0.464,
+  "len": 0.464,
+  "at": 7.387,
+  "after": "تورم!",
+  "measured": 0.44,
+  "start": 7.404
+ },
+ {
+  "b": 21,
+  "kind": "mid",
+  "own": 0.242,
+  "len": 0.14,
+  "at": 8.868,
+  "after": "صدرك",
+  "measured": 0.106,
+  "start": 8.894
+ },
+ {
+  "b": 24,
+  "kind": "mid",
+  "own": 0.062,
+  "len": 0.062,
+  "at": 10.28,
+  "after": "لرجلك",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 25,
+  "kind": "sentence",
+  "own": 0.429,
+  "len": 0.429,
+  "at": 10.507,
+  "after": "بسهولة.",
+  "measured": 0.399,
+  "start": 10.531
+ },
+ {
+  "b": 28,
+  "kind": "dots",
+  "own": 0.312,
+  "len": 0.312,
+  "at": 11.792,
+  "after": "طالع…",
+  "measured": 0.295,
+  "start": 11.809
+ },
+ {
+  "b": 29,
+  "kind": "mid",
+  "own": 0.055,
+  "len": 0.055,
+  "at": 12.261,
+  "after": "محتاج",
+  "measured": 0.046,
+  "start": 12.27
+ },
+ {
+  "b": 31,
+  "kind": "mid",
+  "own": 0.082,
+  "len": 0.082,
+  "at": 12.969,
+  "after": "يزقه",
+  "measured": 0.064,
+  "start": 12.989
+ },
+ {
+  "b": 32,
+  "kind": "mid",
+  "own": 0.045,
+  "len": 0.045,
+  "at": 13.246,
+  "after": "من",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 33,
+  "kind": "sentence",
+  "own": 0.519,
+  "len": 0.48,
+  "at": 13.451,
+  "after": "تحت.",
+  "measured": 0.461,
+  "start": 13.464
+ },
+ {
+  "b": 35,
+  "kind": "dots",
+  "own": 0.282,
+  "len": 0.282,
+  "at": 14.674,
+  "after": "بيزقه…",
+  "measured": 0.273,
+  "start": 14.678
+ },
+ {
+  "b": 37,
+  "kind": "sentence",
+  "own": 0.479,
+  "len": 0.479,
+  "at": 15.893,
+  "after": "رجلك!",
+  "measured": 0.461,
+  "start": 15.905
+ },
+ {
+  "b": 39,
+  "kind": "mid",
+  "own": 0.06,
+  "len": 0.06,
+  "at": 16.886,
+  "after": "ده",
+  "measured": 0.046,
+  "start": 16.9
+ },
+ {
+  "b": 40,
+  "kind": "mid",
+  "own": 0.125,
+  "len": 0.125,
+  "at": 17.28,
+  "after": "قلبك",
+  "measured": 0.104,
+  "start": 17.285
+ },
+ {
+  "b": 41,
+  "kind": "sentence",
+  "own": 0.459,
+  "len": 0.459,
+  "at": 17.582,
+  "after": "التاني.",
+  "measured": 0.438,
+  "start": 17.604
+ },
+ {
+  "b": 43,
+  "kind": "mid",
+  "own": 0.045,
+  "len": 0.045,
+  "at": 18.383,
+  "after": "ما",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 44,
+  "kind": "mid",
+  "own": 0.067,
+  "len": 0.067,
+  "at": 18.814,
+  "after": "كعبك",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 45,
+  "kind": "comma",
+  "own": 0.277,
+  "len": 0.235,
+  "at": 19.206,
+  "after": "يترفع،",
+  "measured": 0.217,
+  "start": 19.216
+ },
+ {
+  "b": 46,
+  "kind": "mid",
+  "own": 0.047,
+  "len": 0.047,
+  "at": 20.139,
+  "after": "السمانة",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 48,
+  "kind": "comma",
+  "own": 0.357,
+  "len": 0.235,
+  "at": 20.913,
+  "after": "عروقك،",
+  "measured": 0.215,
+  "start": 20.92
+ },
+ {
+  "b": 49,
+  "kind": "mid",
+  "own": 0.11,
+  "len": 0.11,
+  "at": 21.629,
+  "after": "فالدم",
+  "measured": 0.091,
+  "start": 21.645
+ },
+ {
+  "b": 50,
+  "kind": "mid",
+  "own": 0.077,
+  "len": 0.077,
+  "at": 22.003,
+  "after": "ينط",
+  "measured": 0.058,
+  "start": 22.021
+ },
+ {
+  "b": 51,
+  "kind": "sentence",
+  "own": 0.399,
+  "len": 0.399,
+  "at": 22.397,
+  "after": "لفوق.",
+  "measured": 0.394,
+  "start": 22.401
+ },
+ {
+  "b": 53,
+  "kind": "mid",
+  "own": 0.072,
+  "len": 0.072,
+  "at": 23.614,
+  "after": "بوابة",
+  "measured": 0.055,
+  "start": 23.626
+ },
+ {
+  "b": 54,
+  "kind": "dots",
+  "own": 0.329,
+  "len": 0.329,
+  "at": 23.944,
+  "after": "بتقفل…",
+  "measured": 0.278,
+  "start": 23.975
+ },
+ {
+  "b": 57,
+  "kind": "sentence",
+  "own": 0.342,
+  "len": 0.42,
+  "at": 25.186,
+  "after": "يرجع!",
+  "measured": 0.389,
+  "start": 25.21
+ },
+ {
+  "b": 59,
+  "kind": "mid",
+  "own": 0.14,
+  "len": 0.14,
+  "at": 26.401,
+  "after": "وهي",
+  "measured": 0.05,
+  "start": 26.469
+ },
+ {
+  "b": 60,
+  "kind": "comma",
+  "own": 0.252,
+  "len": 0.235,
+  "at": 26.623,
+  "after": "ساكتة،",
+  "measured": 0.227,
+  "start": 26.63
+ },
+ {
+  "b": 62,
+  "kind": "mid",
+  "own": 0.052,
+  "len": 0.052,
+  "at": 27.739,
+  "after": "بيركن",
+  "measured": 0.043,
+  "start": 27.742
+ },
+ {
+  "b": 63,
+  "kind": "dots",
+  "own": 0.352,
+  "len": 0.352,
+  "at": 27.958,
+  "after": "تحت…",
+  "measured": 0.343,
+  "start": 27.964
+ },
+ {
+  "b": 64,
+  "kind": "mid",
+  "own": 0.264,
+  "len": 0.14,
+  "at": 28.829,
+  "after": "وجزمتك",
+  "measured": 0.127,
+  "start": 28.839
+ },
+ {
+  "b": 67,
+  "kind": "sentence",
+  "own": 0.584,
+  "len": 0.48,
+  "at": 29.909,
+  "after": "عليك!",
+  "measured": 0.472,
+  "start": 29.917
+ },
+ {
+  "b": 70,
+  "kind": "sentence",
+  "own": 0.394,
+  "len": 0.43,
+  "at": 31.387,
+  "after": "جربوها.",
+  "measured": 0.38,
+  "start": 31.436
+ },
+ {
+  "b": 72,
+  "kind": "mid",
+  "own": 0.097,
+  "len": 0.097,
+  "at": 32.391,
+  "after": "ناس",
+  "measured": 0.076,
+  "start": 32.398
+ },
+ {
+  "b": 74,
+  "kind": "comma",
+  "own": 0.412,
+  "len": 0.235,
+  "at": 32.972,
+  "after": "ساعات،",
+  "measured": 0.221,
+  "start": 32.983
+ },
+ {
+  "b": 75,
+  "kind": "mid",
+  "own": 0.05,
+  "len": 0.05,
+  "at": 33.651,
+  "after": "رجل",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 76,
+  "kind": "mid",
+  "own": 0.055,
+  "len": 0.055,
+  "at": 34.012,
+  "after": "بتتهز",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 78,
+  "kind": "comma",
+  "own": 0.289,
+  "len": 0.235,
+  "at": 34.586,
+  "after": "شوية،",
+  "measured": 0.192,
+  "start": 34.629
+ },
+ {
+  "b": 79,
+  "kind": "mid",
+  "own": 0.205,
+  "len": 0.14,
+  "at": 35.322,
+  "after": "والتانية",
+  "measured": 0.135,
+  "start": 35.327
+ },
+ {
+  "b": 81,
+  "kind": "sentence",
+  "own": 0.496,
+  "len": 0.48,
+  "at": 36.191,
+  "after": "تتحرك.",
+  "measured": 0.395,
+  "start": 36.273
+ },
+ {
+  "b": 84,
+  "kind": "dots",
+  "own": 0.329,
+  "len": 0.329,
+  "at": 37.414,
+  "after": "آدم…",
+  "measured": 0.257,
+  "start": 37.484
+ },
+ {
+  "b": 85,
+  "kind": "mid",
+  "own": 0.05,
+  "len": 0.05,
+  "at": 38.145,
+  "after": "ونفس",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 86,
+  "kind": "sentence",
+  "own": 0.359,
+  "len": 0.37,
+  "at": 38.491,
+  "after": "الكرسي.",
+  "measured": 0.357,
+  "start": 38.504
+ },
+ {
+  "b": 87,
+  "kind": "mid",
+  "own": 0.127,
+  "len": 0.127,
+  "at": 39.383,
+  "after": "الرجل",
+  "measured": 0.056,
+  "start": 39.452
+ },
+ {
+  "b": 88,
+  "kind": "mid",
+  "own": 0.145,
+  "len": 0.14,
+  "at": 39.63,
+  "after": "الساكتة",
+  "measured": 0.133,
+  "start": 39.636
+ },
+ {
+  "b": 89,
+  "kind": "mid",
+  "own": 0.047,
+  "len": 0.047,
+  "at": 40.061,
+  "after": "ورمت",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 90,
+  "kind": "sentence",
+  "own": 0.404,
+  "len": 0.47,
+  "at": 40.356,
+  "after": "شوية.",
+  "measured": 0.388,
+  "start": 40.437
+ },
+ {
+  "b": 93,
+  "kind": "mid",
+  "own": 0.045,
+  "len": 0.045,
+  "at": 41.619,
+  "after": "كانت",
+  "measured": 0.0,
+  "start": null
+ },
+ {
+  "b": 94,
+  "kind": "dots",
+  "own": 0.18,
+  "len": 0.32,
+  "at": 42.013,
+  "after": "بتتهز…",
+  "measured": 0.307,
+  "start": 42.024
+ },
+ {
+  "b": 98,
+  "kind": "sentence",
+  "own": 0.427,
+  "len": 0.427,
+  "at": 43.55,
+  "after": "تقريبا!",
+  "measured": 0.398,
+  "start": 43.571
+ },
+ {
+  "b": 102,
+  "kind": "comma",
+  "own": 0.352,
+  "len": 0.235,
+  "at": 45.015,
+  "after": "يقولك:",
+  "measured": 0.21,
+  "start": 45.033
+ },
+ {
+  "b": 103,
+  "kind": "mid",
+  "own": 0.065,
+  "len": 0.065,
+  "at": 45.429,
+  "after": "بطّل",
+  "measured": 0.051,
+  "start": 45.442
+ },
+ {
+  "b": 104,
+  "kind": "comma",
+  "own": 0.177,
+  "len": 0.21,
+  "at": 46.005,
+  "after": "هز،",
+  "measured": 0.178,
+  "start": 46.032
+ },
+ {
+  "b": 105,
+  "kind": "dots",
+  "own": 0.294,
+  "len": 0.294,
+  "at": 46.864,
+  "after": "وترتني…",
+  "measured": 0.278,
+  "start": 46.877
+ },
+ {
+  "b": 106,
+  "kind": "mid",
+  "own": 0.065,
+  "len": 0.065,
+  "at": 47.657,
+  "after": "إوعى",
+  "measured": 0.055,
+  "start": 47.666
+ },
+ {
+  "b": 107,
+  "kind": "sentence",
+  "own": 0.307,
+  "len": 0.42,
+  "at": 47.974,
+  "after": "توقفها!",
+  "measured": 0.394,
+  "start": 47.989
+ }
+]

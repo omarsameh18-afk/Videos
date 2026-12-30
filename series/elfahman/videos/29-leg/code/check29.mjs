@@ -1,0 +1,12 @@
+// Numbers check, 0 pixels rendered: speed (px per frame at 60 fps) of what the eye follows in every shot, and which captions show when. Reads the same timeline and Direct29 as the video.
+import {build} from 'esbuild'; import fs from 'node:fs';
+const D = 'series/elfahman/videos/29-leg/code/', r = await build({stdin: {contents: `export * from './timeline29'; export {direct} from './Direct29';`, resolveDir: process.cwd() + '/' + D, loader: 'ts'}, bundle: true, write: false, format: 'esm', loader: {'.json': 'json'}, external: ['react', 'remotion', 'react/jsx-runtime'], plugins: [{name: 'nostage', setup: (b) => b.onLoad({filter: /Stage29/}, () => ({contents: 'export const x = 0', loader: 'ts'}))}]});
+fs.writeFileSync('node_modules/.c29.mjs', r.outputFiles[0].text); const M = await import(process.cwd() + '/node_modules/.c29.mjs?' + Date.now()); fs.unlinkSync('node_modules/.c29.mjs');
+const {T, END, camera, duck, down, direct, scene} = M; let h; const nop = () => {}, k = {show: nop, setLeg: nop, setBody: nop, setCut: nop, setChair: nop, SH: {set: nop}, A: {set: nop}, home: (x, y, z) => { h = {x, y, z}; }};
+const PTS = {leg: {calf: [0.035, 0.163], shoe: [-0.2, -0.42], heart: [-0.58, 0.21]}, body: {heart: [0.07, 0.23], foot: [-0.2, -0.4]}, cutaway: {gate: [0, 0.08]}, shoe: {ankle: [0, 0]}, chair: {knees: [0, -0.05], head: [-0.03, 0.4]}, ankles: {left: [-0.15, -0.05], right: [0.2, -0.05]}};
+const CUT = M.SCENES.map(([a]) => a), best = {}, over = {}; let prev = {};
+for (let f = 0; f < END * 60; f++) { const t = f / 60, c = camera(t), s = scene(t), K = 1000 / (1000 - c.z); direct(k, t); const S = (wx, wy) => [540 + (wx - c.x) * K, 960 + (wy - c.y) * K], now = {}, shot = CUT.filter((a) => a <= t).length;
+  for (const [n, [x, y]] of Object.entries(PTS[s])) now[`${shot} ${s}.${n}`] = S(520 + (x - h.x) * h.z * 910, 561 - (y - h.y) * h.z * 910);
+  now[`${shot} board corner`] = S(110, 1016); if (duck(t) < 300) now[`${shot} his face`] = S(540, 1010 + duck(t) + 5 * down(t));
+  for (const n in now) { const [x, y] = now[n], p = prev[n]; if (!p || x < 0 || x > 1080 || y < 0 || y > 1920) continue; const d = Math.hypot(x - p[0], y - p[1]); if (!(best[n]?.[0] >= d)) best[n] = [d, t]; if (d > 40) (over[n] ??= []).push(t.toFixed(2)); } prev = now; }
+console.log(Object.entries(best).map(([n, [d, t]]) => `${n}: ${d.toFixed(0)} px @${t.toFixed(2)}`).join('\n')); console.log('over 40 px:', JSON.stringify(over));

@@ -660,3 +660,18 @@ Model gpt-image-2.5-sunburst, 2K high. A reference picture raises the price from
 | shoe, 1st (rejected) | 19U7PR6Gtgm8DwVVBziT | 518 |
 | ankles, 1st (rejected) | ZbnLGPEqhJ18vMD6HTUY | 518 |
 | **Pictures total** | | **3,839** |
+
+### Episode 29: voice (2026-12-30)
+
+ElevenLabs v4 (`eleven_v4`), voice Fodoly `XFkxnO6GgzVSxqEN2NVq`, one take each.
+
+| Step | Generation ID | Credits |
+|---|---|---|
+| Pre-test 1, lines 1, 2, 5, 6, 7, 8, 13 | hifwVzvq1EPEjORPRvrw | 258 |
+| Transcript of pre-test 1 (only وترتني wrong) | oZlsUSZTGLcT2a30Ag05 | 166 |
+| Pre-test 2, وترتني spelled وَتَّرْتيني | yTDeEzosBRFXDjNHFXXT | 41 |
+| Transcript of pre-test 2 (right) | YHfY55mTbJT3h3NHgyv9 | 32 |
+| Full take, 13 lines (49.84 s raw, 49.19 s after pacing) | mUqUoiBSxZkVJE3SGAGy | 450 |
+| **Voice total (cap 1,250)** | | **947** |
+
+Account: 17,260 before, 18,207 / 146,071 after. Whole episode: 3,839 + 947 = 4,786. Sounds, thumbnail and video were made locally: 0 credits.
