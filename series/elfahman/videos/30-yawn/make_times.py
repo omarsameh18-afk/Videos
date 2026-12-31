@@ -1,9 +1,9 @@
-# scribe_words.json (paced voice) -> code/words.json (161 items, w exactly as in script.txt) and code/env.json (mouth 0..1, 60 a second, smoothed). 0 credits.
+# scribe_words.json (paced voice) -> code/words.json (164 items, w exactly as in script.txt) and code/env.json (mouth 0..1, 60 a second, smoothed). 0 credits.
 import json, subprocess, numpy as np
 L = [l.split() for l in open('script.txt').read().split('\n') if l.strip()]; W = json.load(open('scribe_words.json'))['words']; o, k = [], 0
 for i, l in enumerate(L):
     for w in l: o.append({'w': w, 's': W[k]['start'], 'e': W[k]['end'], 'line': i}); k += 1
-assert len(o) == len(W) == 161 and len(L) == 19 and all(o[i]['s'] < o[i]['e'] <= o[i + 1]['s'] + .02 for i in range(160))
+assert len(o) == len(W) == 164 and len(L) == 19 and all(o[i]['s'] < o[i]['e'] <= o[i + 1]['s'] + .02 for i in range(163))
 json.dump(o, open('code/words.json', 'w'), ensure_ascii=False, indent=0)
 SR = 48000; a = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', 'audio/vo.mp3', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32)
 n = int(np.ceil(len(a) / 800)); a = np.pad(a, (400, 1600)); r = np.array([np.sqrt((a[i * 800:i * 800 + 1600] ** 2).mean()) for i in range(n)]); d = 20 * np.log10(r + 1e-9); hi = np.percentile(d, 90)

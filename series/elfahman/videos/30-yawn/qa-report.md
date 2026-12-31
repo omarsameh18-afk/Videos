@@ -1,4 +1,7 @@
-# Third version (2026-12-31, night): this is the current final, 70.37 s
+# Fourth version (2026-12-31, 20:10): this is the current final, 71.27 s
+Only line 14 changed: "إنه معدي!" became "إنه بيتنقل من واحد للتاني!" (`fixline14.py`), voice, captions, times, sounds and render. The rest of the voice is the third version. 4,276 frames, -14.1 LUFS, no frozen or blank frames.
+
+# Third version (2026-12-31, night): 70.37 s
 Built by `fixvoice3.py` (uses `unpace.py`) from `audio/yawnfix4.mp3` and the second voice. In all 8 b-forms of the verb the t is held closed for 170 ms (was about 100). `tools/pace.py` cuts off the last b / k of a sentence, so `unpace.py` replaces it. Lines 14, 17, 18 reworded in voice and captions. White line above the brain shot fixed. 4,222 frames, -14.0 LUFS, no frozen or blank frames. No human ear has judged it yet. The reports below are about older versions.
 
 # Voice fix (2026-12-31, evening): this replaces the first final

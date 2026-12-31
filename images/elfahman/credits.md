@@ -727,12 +727,14 @@ Spelling that works in eleven_v4: the verb split in two, `بِتْ تاوِب`, 
 
 ### Episode 30: last voice round (2026-12-31, night). Cap approved by Omar: 600
 
-After a "b" the verb needs a hard closed double t (bit-TAAweb). بيعدي was said "bi-3addi", so it became معدي; lines 17 and 18 now use يتأثر.
+After a "b" the verb needs a hard closed double t (bit-TAAweb). بيعدي was said "bi-3addi", so it became "بيتنقل من واحد للتاني"; lines 17 and 18 now use يتأثر.
 
 | Step | Generation ID | Credits |
 |---|---|---|
 | Spelling test (not used) | Kct0SMWmAV8WIPoektxo | 81 |
 | Nine lines or parts of lines (used) | k8CX28azAVRj0EcZRj7U | 275 |
-| **Total** | | **356** |
+| Line 14, three spellings of معدي (not used: the voice drops or stretches the u) | Cmcs7HKvnGrpiH9hsKzg | 90 |
+| Line 14, three wordings ("إنه بيتنقل من واحد للتاني" used, chosen by Omar) | AGBxpDiCQVA2MBIRVu4g | 83 |
+| **Total** | | **529** |
 
-Account: 21,510 before, 21,866 / 146,071 after. Whole episode: 2,447 + 356 = 2,803.
+Whole episode: 2,447 + 529 = 2,976.
