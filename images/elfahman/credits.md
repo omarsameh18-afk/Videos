@@ -710,3 +710,17 @@ Voice: ElevenLabs v4 (`eleven_v4`), Fodoly `XFkxnO6GgzVSxqEN2NVq`, connector def
 | **Voice total (cap 1,250)** | | **1,116** |
 
 Account: 19,613 before, 20,729 / 146,071 after. Whole episode: 550 + 1,116 = 1,666. Sounds, thumbnail and video: 0 credits.
+
+### Episode 30: voice fix, the verb "to yawn" (2026-12-31)
+
+Omar heard the verb wrong: an extra "te" (te-te-taaweb) and the plural without its long a (bi-toobu). Right: one tight double t, then a clear long a: bit-taaweb, biyit-taaweb, biyit-tawbu.
+Spelling that works in eleven_v4: the verb split in two, `بِتْ تاوِب`, `بِيِتْ تاوِب`, `بِيِتْ تاوْبوا`, `تِتْ تاوِب`. Whisper writing "تتتاوب" is a real fault, not a spelling difference: check the spectrogram.
+
+| Step | Generation ID | Credits |
+|---|---|---|
+| Test A, spelling with double alef | w46GbNulVox1Di8pSec5 | 81 |
+| Test B, split spelling (right; parts used) | KCNt2GWs2APOmG0sfzYO | 83 |
+| Nine lines, split spelling (most used) | fqjCju8tIwV57Ng8zgW8 | 358 |
+| Four lines again (not used) | YphoVifzp4vkCranMqlT | 179 |
+| One clause of line 5 (used) | gPz6U5XUaiGiOIvXvzE8 | 80 |
+| **Fix total** | | **781** |

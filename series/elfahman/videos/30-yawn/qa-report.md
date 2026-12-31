@@ -1,3 +1,6 @@
+# Voice fix (2026-12-31, evening): this replaces the first final
+The verb "to yawn" was wrong in lines 1, 2, 5, 8, 12, 13, 15, 19. Those lines come from new recordings, lines 3, 4, 6, 7, 9-11, 14, 16-18 are unchanged. Every yawn word now shows one closed t and then the long a on the spectrogram. New length 70.17 s, new times, sounds and render. Built by `fixvoice.py`; source audio in `audio/`. The report below is about the first version.
+
 # Episode 30 (yawning): QA report
 
 - File: `elfahman-30-yawn.mp4`, 67.90 s (4,074 frames), 45.6 MB, H.264 + AAC 192k. One full render.
