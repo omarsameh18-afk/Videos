@@ -689,3 +689,24 @@ Same voice and settings. All transcripts were made locally (faster-whisper mediu
 | **Fix total (cap 1,100)** | | **856** |
 
 Account: 18,207 before, 19,063 / 146,071 after. Whole episode: 3,839 + 947 + 856 = 5,642. Pictures, sounds and video: 0 credits.
+
+## Episode 30: yawning (2026-12-31)
+
+Pictures (made in the planning chat, gpt-image-2.5-sunburst; everything else is drawn in code):
+
+| Picture | Generation ID | Credits |
+|---|---|---|
+| in_hot.jpg | xZ4YL9TVuUpaLTumEEA6 | 275 |
+| in_mouth.jpg | Sy9DCEEIRdainLqX3mIf | 275 |
+
+Voice: ElevenLabs v4 (`eleven_v4`), Fodoly `XFkxnO6GgzVSxqEN2NVq`, connector defaults, one take each. All transcripts were local (faster-whisper medium and large-v3-turbo): 0 credits.
+
+| Step | Generation ID | Credits |
+|---|---|---|
+| Pre-test 1, lines 1, 2, 8, 10, 11, 14, 17, 18, 19 | 3376kY3ScRuxFYScy4Pm | 300 |
+| Pre-test 2, lines 1, 2, 19, spelling تِتَّاوِبْ (not better) | jVkUZPzZVzii6crm3r6H | 83 |
+| Pre-test 3, the verb spelled تِتْتَااوِب (right; its line-19 phrase is used in the final voice) | kntblSkz1mkA7xd9jLgH | 58 |
+| Full take, 19 lines (67.6 s raw, 67.9 s after pacing) | 2nRJcwhv9XKHjYqqGF5a | 675 |
+| **Voice total (cap 1,250)** | | **1,116** |
+
+Account: 19,613 before, 20,729 / 146,071 after. Whole episode: 550 + 1,116 = 1,666. Sounds, thumbnail and video: 0 credits.
