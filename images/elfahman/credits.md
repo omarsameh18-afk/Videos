@@ -724,3 +724,15 @@ Spelling that works in eleven_v4: the verb split in two, `بِتْ تاوِب`, 
 | Four lines again (not used) | YphoVifzp4vkCranMqlT | 179 |
 | One clause of line 5 (used) | gPz6U5XUaiGiOIvXvzE8 | 80 |
 | **Fix total** | | **781** |
+
+### Episode 30: last voice round (2026-12-31, night). Cap approved by Omar: 600
+
+After a "b" the verb needs a hard closed double t (bit-TAAweb). بيعدي was said "bi-3addi", so it became معدي; lines 17 and 18 now use يتأثر.
+
+| Step | Generation ID | Credits |
+|---|---|---|
+| Spelling test (not used) | Kct0SMWmAV8WIPoektxo | 81 |
+| Nine lines or parts of lines (used) | k8CX28azAVRj0EcZRj7U | 275 |
+| **Total** | | **356** |
+
+Account: 21,510 before, 21,866 / 146,071 after. Whole episode: 2,447 + 356 = 2,803.

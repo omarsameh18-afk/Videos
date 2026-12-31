@@ -112,8 +112,8 @@ bed(s0(14), e0(14), 'bus', lambda d: hum(d, 72, 90, 380, .4), -3, .2, .2)
 bed(s0(15), e0(15), 'cafe', lambda d: crowd(d, 220, 1200, 5), -8, .2, .2); cue(s0(15) + .12, 'pop', pop(500), 0); cue(at(15, 3), 'glass', glass(), -3)
 # 17 bubbles and the child
 t = s0(16) + .3
-while t < at(16, 6) - .5: cue(t, 'soap', pop(700 + 400 * rng.random(), .06), -3); t += .4 + .35 * rng.random()
-cue(at(16, 6) - .35, 'happy', happy(), -1); [cue(at(16, 6) + q, 'soap', pop(800 + 300 * rng.random(), .06), -3) for q in (.55, 1.0) if at(16, 6) + q < e0(16)]
+while t < e0(16) - .3: cue(t, 'soap', pop(700 + 400 * rng.random(), .06), -3); t += .4 + .35 * rng.random()
+cue(at(16, 2) - .05, 'happy', happy(), -1); [cue(at(16, 2) + q, 'soap', pop(800 + 300 * rng.random(), .06), -3) for q in (.55, 1.0) if at(16, 2) + q < e0(16)]
 # 18 the dog, then air on the flight out
 cue(at(17, 4), 'dog', dogy(), 3); cue(out - .55, 'air', air(.95, 280, 850), 1)
 with wave.open(D + 'audio/sfx_mix.wav', 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())

@@ -1,3 +1,6 @@
+# Third version (2026-12-31, night): this is the current final, 70.37 s
+Built by `fixvoice3.py` (uses `unpace.py`) from `audio/yawnfix4.mp3` and the second voice. In all 8 b-forms of the verb the t is held closed for 170 ms (was about 100). `tools/pace.py` cuts off the last b / k of a sentence, so `unpace.py` replaces it. Lines 14, 17, 18 reworded in voice and captions. White line above the brain shot fixed. 4,222 frames, -14.0 LUFS, no frozen or blank frames. No human ear has judged it yet. The reports below are about older versions.
+
 # Voice fix (2026-12-31, evening): this replaces the first final
 The verb "to yawn" was wrong in lines 1, 2, 5, 8, 12, 13, 15, 19. Those lines come from new recordings, lines 3, 4, 6, 7, 9-11, 14, 16-18 are unchanged. Every yawn word now shows one closed t and then the long a on the spectrogram. New length 70.17 s, new times, sounds and render. Built by `fixvoice.py`; source audio in `audio/`. The report below is about the first version.
 
